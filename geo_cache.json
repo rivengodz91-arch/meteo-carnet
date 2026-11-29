@@ -12,6 +12,10 @@
 38.994,
 -1.856
 ],
+"Alkmaar|Netherlands": [
+52.632,
+4.749
+],
 "Almaty|Kazakhstan": [
 43.252,
 76.912
@@ -417,6 +421,10 @@
 56.469,
 -2.975
 ],
+"Dunkerque|France": [
+51.041,
+2.55
+],
 "Edinburgh|Scotland": [
 55.952,
 -3.196
@@ -583,6 +591,10 @@
 "Hannover|Germany": [
 52.371,
 9.733
+],
+"Hartberg|Austria": [
+47.283,
+15.967
 ],
 "Heidenheim|Germany": [
 48.678,
@@ -898,6 +910,10 @@
 47.51,
 6.798
 ],
+"Montpellier|France": [
+43.611,
+3.876
+],
 "Monza|Italy": [
 45.58,
 9.272
@@ -1050,6 +1066,10 @@
 49.675,
 13.275
 ],
+"Ponta Delgada|Portugal": [
+37.74,
+-25.669
+],
 "Portland, Oregon|USA": [
 45.523,
 -122.676
@@ -1141,6 +1161,10 @@
 "Sabadell|Spain": [
 41.543,
 2.109
+],
+"Saint-Etienne|France": [
+45.434,
+4.39
 ],
 "Saint-Ouen, Paris|France": [
 48.907,
@@ -1311,6 +1335,10 @@
 32.503,
 -117.004
 ],
+"Tilburg|Netherlands": [
+51.556,
+5.091
+],
 "Tirana|Albania": [
 41.327,
 19.819
@@ -1399,6 +1427,10 @@
 "Vigo|Spain": [
 42.233,
 -8.723
+],
+"Villarreal|Spain": [
+38.726,
+-7.215
 ],
 "Villeta|Paraguay": [
 -25.507,
