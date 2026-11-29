@@ -1044,3 +1044,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401875540,2026-11-22T13:30Z,Sparta Rotterdam,AZ Alkmaar,1,5,Rotterdam,Netherlands,9.0,0,6.8,6.8
 401875542,2026-11-22T15:45Z,Go Ahead Eagles,Fortuna Sittard,0,1,Deventer,Netherlands,12.0,0,11.6,5.1
 401875536,2026-11-27T19:00Z,FC Groningen,Willem II,1,1,Groningen,Netherlands,16.0,0,12.1,-1.6
+401875537,2026-11-28T15:30Z,Excelsior,Telstar,1,0,Rotterdam,Netherlands,9.0,0,15.8,1.7
+401875531,2026-11-28T17:45Z,PSV Eindhoven,Go Ahead Eagles,4,0,Eindhoven,Netherlands,22.0,0,15.4,0.7
+401875530,2026-11-28T20:00Z,SC Cambuur,Sparta Rotterdam,2,2,Leeuwarden,Netherlands,1.0,0,25.2,0.7

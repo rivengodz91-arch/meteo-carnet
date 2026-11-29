@@ -1299,3 +1299,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401899534,2026-11-25T19:00Z,Mantova,Arezzo,3,0,Mantova,Italy,209.0,0.4,10.5,6.8
 401899533,2026-11-25T19:00Z,Padova,Sampdoria,1,2,Padova,Italy,329.0,0,3.2,6.7
 401899531,2026-11-25T19:00Z,Pisa,Modena,1,1,Pisa,Italy,4.0,4.0,8.9,11.6
+401899528,2026-11-28T14:00Z,Ascoli,Virtus Entella,2,0,Ascoli Piceno,Italy,154.0,0,19.5,8.2
+401899527,2026-11-28T14:00Z,Carrarese,Juve Stabia,3,1,Carrara,Italy,100.0,0,10.1,12.0
+401899525,2026-11-28T14:00Z,Empoli,Hellas Verona,2,2,Empoli,Italy,28.0,0,20.1,9.4
+401899524,2026-11-28T16:15Z,Vicenza,Cesena,1,1,Vicenza,Italy,39.0,0,5.4,5.4
+401899522,2026-11-28T18:30Z,Palermo,Benevento,3,0,Palermo,Italy,14.0,3.2,9.1,12.9

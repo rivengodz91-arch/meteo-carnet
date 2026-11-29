@@ -590,3 +590,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878333,2026-11-21T20:00Z,Motherwell,Rangers,1,2,Motherwell,Scotland,87.0,0,7.2,17.3
 401878348,2026-11-24T19:45Z,Hibernian,Dundee,2,1,Edinburgh,Scotland,66.0,1.0,21.5,3.7
 401878345,2026-11-24T20:00Z,Rangers,Aberdeen,3,2,Glasgow,Scotland,40.0,3.1,9.8,4.8
+401878332,2026-11-28T15:00Z,Aberdeen,Dundee,2,0,Aberdeen,Scotland,13.0,3.2,36.0,7.4
+401878331,2026-11-28T15:00Z,Dundee United,St Johnstone,2,7,Dundee,Scotland,77.0,2.0,16.1,4.1
+401878328,2026-11-28T15:00Z,Rangers,Falkirk,2,1,Glasgow,Scotland,40.0,0.3,12.6,5.4
+401878327,2026-11-28T15:00Z,St Mirren,Kilmarnock,1,4,Paisley,Scotland,50.0,0.1,12.7,5.4
+401878329,2026-11-28T17:45Z,Motherwell,Hibernian,3,0,Motherwell,Scotland,87.0,0,31.9,20.7

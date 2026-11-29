@@ -1566,3 +1566,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401883111,2026-11-22T20:00Z,Burgos,Albacete,1,0,Burgos,Spain,863.0,0,8.8,4.9
 401883110,2026-11-23T19:30Z,Ceuta,Almería,2,3,Ceuta,Spain,22.0,0,20.8,17.2
 401883102,2026-11-27T19:30Z,Leganés,CD Sabadell,0,0,"Leganés, Madrid",Spain,672.0,0,1.9,8.2
+401883101,2026-11-28T13:00Z,Las Palmas,FC Andorra,4,1,Las Palmas de Gran Canaria,Spain,122.0,0.2,8.8,21.1
+401882297,2026-11-28T15:15Z,Albacete,Tenerife,4,0,Albacete,Spain,695.0,0,3.4,14.8
+401882296,2026-11-28T15:15Z,Eldense,Girona,3,2,Elda,Spain,412.0,0,9.8,16.0
+401883104,2026-11-28T17:30Z,Eibar,Burgos,3,0,Eibar,Spain,133.0,0,9.4,12.2
+401883100,2026-11-28T20:00Z,Real Valladolid,Real Sociedad II,3,1,Valladolid,Spain,702.0,0,4.3,7.3

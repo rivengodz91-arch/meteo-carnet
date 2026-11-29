@@ -1259,3 +1259,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401875001,2026-11-22T19:45Z,Atalanta,Internazionale,4,4,Bergamo,Italy,249.0,0,7.6,6.6
 401875009,2026-11-23T19:45Z,Monza,Fiorentina,3,0,Monza,Italy,162.0,0,10.5,7.9
 401875004,2026-11-27T19:45Z,Venezia,Bologna,0,0,Venezia,Italy,160.0,0,0.6,5.4
+401875081,2026-11-28T14:00Z,Frosinone,Parma,3,0,Frosinone,Italy,291.0,0,2.5,13.7
+401874826,2026-11-28T17:00Z,Torino,Lazio,1,2,Torino,Italy,239.0,0,7.4,5.5
+401874977,2026-11-28T19:45Z,Internazionale,Genoa,4,0,Milano,Italy,635.0,0,11.6,4.1

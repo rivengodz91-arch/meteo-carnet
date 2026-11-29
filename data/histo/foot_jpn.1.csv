@@ -1247,3 +1247,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401877530,2026-11-25T10:00Z,Mito Hollyhock,Tokyo Verdy 1969,1,0,Nakatsu,Japan,7.0,0,10.0,7.7
 401877545,2026-11-25T10:00Z,V-Varen Nagasaki,Kawasaki Frontale,1,2,Nagasaki,Japan,15.0,0,3.5,9.7
 401877547,2026-11-25T10:30Z,Urawa Red Diamonds,Cerezo Osaka,2,2,Saitama,Japan,16.0,0,3.3,9.0
+401877537,2026-11-28T05:00Z,Kyoto Sanga,Cerezo Osaka,4,1,Kyoto,Japan,50.0,0.3,13.8,18.4
+401877539,2026-11-28T05:00Z,Shimizu S-Pulse,Urawa Red Diamonds,1,0,Shimzu,Japan,,,,
+401877542,2026-11-28T06:00Z,Kashima Antlers,Fagiano Okayama,1,1,Kashima,Japan,20.0,0.7,22.4,13.5
+401877516,2026-11-28T06:00Z,Vissel Kobe,JEF United Ichihara-Chiba,3,1,Kobe,Japan,35.0,0.5,29.4,17.3
+401877525,2026-11-28T07:00Z,Kashiwa Reysol,Sanfrecce Hiroshima,3,1,Kashiwa,Japan,24.0,0,5.6,14.8

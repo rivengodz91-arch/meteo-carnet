@@ -787,3 +787,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401896809,2026-11-22T17:00Z,Olympiacos,Iraklis,6,2,Piraeus,Greece,29.0,0,11.5,18.3
 401896724,2026-11-22T17:30Z,PAOK,Kifisia,4,0,Thessaloniki,Greece,-9999.0,0,10.1,14.5
 401896728,2026-11-23T15:00Z,Asteras Tripoli,Aris,0,1,Tripoli,Greece,660.0,0,31.8,13.6
+401896807,2026-11-28T15:00Z,Iraklis,Panetolikos,3,0,Thessaloniki,Greece,-9999.0,2.3,11.5,11.2
+401896723,2026-11-28T15:00Z,Volos NFC,Asteras Tripoli,0,0,Volos,Greece,52.0,1.1,1.4,15.1
+401896808,2026-11-28T18:00Z,Kifisia,Kalamata,2,2,Athens,Greece,70.0,4.8,13.0,14.7
