@@ -282,9 +282,21 @@
      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602283811"
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "presse": [
+    {
+     "reseau": "Boulangerie Ange",
+     "titre": "Orange. Écho du commerce : Samy et Adrien Nerguti ouvrent une boulangerie Ange - Le Dauphiné Libéré",
+     "source": "Le Dauphiné Libéré",
+     "publie": "Sat, 28 Nov 2026",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXZKVmFIN2V2TzQ0RnNFdHRQbW9GYlc5aVY1ck40WFFGVzdmTjIwSUFic2FVZTV6SF9tMDl0TzVJQ3Z1WXVZTC01QVFVNUNuYTdlbWlsVi1NRW92b0xfbU5NVWFyMkhCMkZXcVpXdnFhbEpnelk1emtYeUNRbXZYbHc4aU5ZX2VGQm1zSGtqQTQ2bUY1dkFzSmRfdlFkV20zcDBvTW40LXUzaFFfaG52Z3dINUtFdw?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-11-28T05:37+00:00",
+ "maj": "2026-11-29T05:37+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",

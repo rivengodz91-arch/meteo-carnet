@@ -1,23 +1,16 @@
 {
- "maj": "2026-11-28T05:37+00:00",
+ "maj": "2026-11-29T05:37+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
     "nouveaux": [
      {
-      "reseau": "L'Orange Bleue",
-      "titre": "Riorges. La nouvelle salle de sport l’Orange Bleue a ouvert ses portes - Le Progrès",
-      "source": "Le Progrès",
-      "publie": "Fri, 27 Nov 2026",
-      "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWtSU09kYmJ3NFJJU2JsOWM0eGt5T1o4WDNmcmN6UjZVc2hVM2hjZXFtSWNCNy0yLXBUM1hHRWJBMmtQTS00eU5wMk1OZ3JRUEVHLWNETXdqOUFVZmtfZERoOTNNbUNFRHJOYU00cXg4b09GOW04R2IxaDVSNEc1LU9jdGNJUnhKLXhDcTluZHhEMmRFTHRzdVI1UERtaml6N0VqSWtB?oc=5"
-     },
-     {
-      "reseau": "Biocoop",
-      "titre": "Saint-Herblain. Biocoop Nantes Atlantis ouvre ses portes le 3 décembre - maville.com",
-      "source": "maville.com",
-      "publie": "Fri, 27 Nov 2026",
-      "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObXJqOE9EQmhCcGM1WVFSTWM3bTdCVHZyczBDeFRWbDMzQXNBR1dDcVgzcWZocVprNjg2dXZvejhhTWQ1QV9yTUhoQlk4cmgzdHFkQ1BkZzN2VHZ2Wk5tMGItWDZLWURUZUdRTTNxcmtwT1JMX2hWZC1TT29zNENtTWQ2VW9JU2pUalRqYUdfZkZiMHdQdVNsMnpQRy1EQllvR0g2dGszbGhSTXpYYWZfV2ZTTHBjR2NUZ2hMYXNCbzJrYzRSaFhMYVpjUDAyUQ?oc=5"
+      "reseau": "Boulangerie Ange",
+      "titre": "Orange. Écho du commerce : Samy et Adrien Nerguti ouvrent une boulangerie Ange - Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré",
+      "publie": "Sat, 28 Nov 2026",
+      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXZKVmFIN2V2TzQ0RnNFdHRQbW9GYlc5aVY1ck40WFFGVzdmTjIwSUFic2FVZTV6SF9tMDl0TzVJQ3Z1WXVZTC01QVFVNUNuYTdlbWlsVi1NRW92b0xfbU5NVWFyMkhCMkZXcVpXdnFhbEpnelk1emtYeUNRbXZYbHc4aU5ZX2VGQm1zSGtqQTQ2bUY1dkFzSmRfdlFkV20zcDBvTW40LXUzaFFfaG52Z3dINUtFdw?oc=5"
      }
     ],
     "requetes_ko": []
@@ -26,17 +19,7 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "BODACC",
-      "fournisseur_connu": false,
-      "date": "2026-11-27",
-      "fournisseur": "AGENCE FRANCAISE DE L'ENERGIE (AFDE)",
-      "siren": "908320203",
-      "quoi": "Jugement de clôture pour insuffisance d'actif",
-      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602283811"
-     }
-    ],
+    "alertes": [],
     "fournisseurs_suivis": 1475
    }
   },
@@ -44,12 +27,12 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-11-28",
-    "moy_7j": 232.0,
-    "moy_30j": 216.6,
-    "moy_365j": 97.3,
+    "dernier_jour": "2026-11-29",
+    "moy_7j": 247.7,
+    "moy_30j": 214.5,
+    "moy_365j": 97.6,
     "seuil_bas_20pct": 41.7,
-    "rang_7j_sur_an_pct": 95,
+    "rang_7j_sur_an_pct": 97,
     "alerte": null
    }
   }
