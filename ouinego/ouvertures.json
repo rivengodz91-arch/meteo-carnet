@@ -40,6 +40,83 @@
    "cp": "27220",
    "ville": "SAINT ANDRE DE L'EURE",
    "date": "2026-11-23"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beauzelle/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beziers-riquet/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-coutances/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-montelimar/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-orvault-le-cardo/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-trelissac/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-uzes/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Biocoop",
+   "lien": "https://www.biocoop.fr/pays-de-la-loire/loire-atlantique/NANTES/BIOCOOP-NANTES-SAINTE-THERESE",
+   "cp": "44300",
+   "ville": "NANTES",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "5àSec",
+   "lien": "https://www.5asec.fr/fr/magasin/pressing-5-a-sec-toulouse-purpan/",
+   "cp": "31000",
+   "ville": "TOULOUSE",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Fitness Park",
+   "lien": "https://www.fitnesspark.fr/club/dechy/",
+   "cp": "59187",
+   "ville": "Dechy",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Fitness Park",
+   "lien": "https://www.fitnesspark.fr/club/montrouge/",
+   "cp": "92220",
+   "ville": "Bagneux",
+   "date": "2026-11-30"
+  },
+  {
+   "reseau": "Fitness Park",
+   "lien": "https://www.fitnesspark.fr/club/rouen-rive-droite/",
+   "cp": "76000",
+   "ville": "Rouen",
+   "date": "2026-11-30"
   }
  ]
 }

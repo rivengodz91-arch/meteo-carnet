@@ -86,6 +86,24 @@
    "quoi": "Jugement de clôture pour insuffisance d'actif",
    "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602283811",
    "vu_le": "2026-11-28"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-11-30",
+   "fournisseur": "AGENCE FRANCAISE DE L'ENERGIE (AFDE)",
+   "siren": "908320203",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/908320203",
+   "vu_le": "2026-11-30"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-11-30",
+   "fournisseur": "POWER TRIANGLE",
+   "siren": "931463855",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/931463855",
+   "vu_le": "2026-11-30"
   }
  ]
 }

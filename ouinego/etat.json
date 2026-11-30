@@ -1,16 +1,146 @@
 {
- "maj": "2026-11-29T05:37+00:00",
+ "maj": "2026-11-30T05:53+00:00",
  "robots": {
+  "ouvertures": {
+   "statut": "ok",
+   "resultat": {
+    "reseaux": {
+     "Boulangerie Ange": {
+      "statut": "ok",
+      "magasins": 333,
+      "nouveaux": 7,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Biocoop": {
+      "statut": "ok",
+      "magasins": 725,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "5àSec": {
+      "statut": "ok",
+      "magasins": 197,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 1
+     },
+     "Tutti Pizza": {
+      "statut": "ok",
+      "magasins": 73,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 1
+     },
+     "Moustache Glaces": {
+      "statut": "ok",
+      "magasins": 51,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Fitness Park": {
+      "statut": "ok",
+      "magasins": 864,
+      "nouveaux": 3,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Keep Cool": {
+      "statut": "ok",
+      "magasins": 246,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "L'Orange Bleue": {
+      "statut": "ok",
+      "magasins": 404,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     }
+    },
+    "nouveaux": [
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beauzelle/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beziers-riquet/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-coutances/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-montelimar/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-orvault-le-cardo/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-trelissac/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-uzes/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Biocoop",
+      "lien": "https://www.biocoop.fr/pays-de-la-loire/loire-atlantique/NANTES/BIOCOOP-NANTES-SAINTE-THERESE",
+      "cp": "44300",
+      "ville": "NANTES"
+     },
+     {
+      "reseau": "5àSec",
+      "lien": "https://www.5asec.fr/fr/magasin/pressing-5-a-sec-toulouse-purpan/",
+      "cp": "31000",
+      "ville": "TOULOUSE"
+     },
+     {
+      "reseau": "Fitness Park",
+      "lien": "https://www.fitnesspark.fr/club/dechy/",
+      "cp": "59187",
+      "ville": "Dechy"
+     },
+     {
+      "reseau": "Fitness Park",
+      "lien": "https://www.fitnesspark.fr/club/montrouge/",
+      "cp": "92220",
+      "ville": "Bagneux"
+     },
+     {
+      "reseau": "Fitness Park",
+      "lien": "https://www.fitnesspark.fr/club/rouen-rive-droite/",
+      "cp": "76000",
+      "ville": "Rouen"
+     }
+    ]
+   }
+  },
   "presse": {
    "statut": "ok",
    "resultat": {
     "nouveaux": [
      {
-      "reseau": "Boulangerie Ange",
-      "titre": "Orange. Écho du commerce : Samy et Adrien Nerguti ouvrent une boulangerie Ange - Le Dauphiné Libéré",
-      "source": "Le Dauphiné Libéré",
-      "publie": "Sat, 28 Nov 2026",
-      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXZKVmFIN2V2TzQ0RnNFdHRQbW9GYlc5aVY1ck40WFFGVzdmTjIwSUFic2FVZTV6SF9tMDl0TzVJQ3Z1WXVZTC01QVFVNUNuYTdlbWlsVi1NRW92b0xfbU5NVWFyMkhCMkZXcVpXdnFhbEpnelk1emtYeUNRbXZYbHc4aU5ZX2VGQm1zSGtqQTQ2bUY1dkFzSmRfdlFkV20zcDBvTW40LXUzaFFfaG52Z3dINUtFdw?oc=5"
+      "reseau": "Wefit",
+      "titre": "À Changé (72), un ancien adhérent devenu coach ouvre sa salle de sport Wefit.club - Toute la Franchise",
+      "source": "Toute la Franchise",
+      "publie": "Sun, 29 Nov 2026",
+      "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbV9EaXpkbEp4cGdsMDYya1kybEhSSUFBOW1WQ3FYVjRPYjAzeUQzaEFqMmVjMTY2TVlmcnh3QzQ5a1FqbWFCZjNwckl5MXZmV3VveW1EdDFLTTVuSkZiMTR3UzQ2eUtNVi1IMURhdjFyd3RpOXVVeldGaGU4SXROTHFodkU5bE1JVGFpXzZ6UlFrdw?oc=5"
      }
     ],
     "requetes_ko": []
@@ -19,18 +149,74 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
-    "fournisseurs_suivis": 1475
+    "alertes": [
+     {
+      "source": "Registre",
+      "date": "2026-11-30",
+      "fournisseur": "AGENCE FRANCAISE DE L'ENERGIE (AFDE)",
+      "siren": "908320203",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/908320203"
+     },
+     {
+      "source": "Registre",
+      "date": "2026-11-30",
+      "fournisseur": "POWER TRIANGLE",
+      "siren": "931463855",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/931463855"
+     }
+    ],
+    "fournisseurs_suivis": 1477,
+    "erreurs": [
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 429: Too Many Requests",
+     "bodacc: HTTP Error 403: Forbidden",
+     "bodacc: HTTP Error 403: Forbidden",
+     "bodacc: HTTP Error 403: Forbidden"
+    ]
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-11-29",
-    "moy_7j": 247.7,
-    "moy_30j": 214.5,
-    "moy_365j": 97.6,
+    "dernier_jour": "2026-11-30",
+    "moy_7j": 248.1,
+    "moy_30j": 214.3,
+    "moy_365j": 98.1,
     "seuil_bas_20pct": 41.7,
     "rang_7j_sur_an_pct": 97,
     "alerte": null

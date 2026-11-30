@@ -294,10 +294,108 @@
      "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXZKVmFIN2V2TzQ0RnNFdHRQbW9GYlc5aVY1ck40WFFGVzdmTjIwSUFic2FVZTV6SF9tMDl0TzVJQ3Z1WXVZTC01QVFVNUNuYTdlbWlsVi1NRW92b0xfbU5NVWFyMkhCMkZXcVpXdnFhbEpnelk1emtYeUNRbXZYbHc4aU5ZX2VGQm1zSGtqQTQ2bUY1dkFzSmRfdlFkV20zcDBvTW40LXUzaFFfaG52Z3dINUtFdw?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "ouvertures": [
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beauzelle/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-beziers-riquet/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-coutances/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-montelimar/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-orvault-le-cardo/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-trelissac/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-uzes/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Biocoop",
+     "lien": "https://www.biocoop.fr/pays-de-la-loire/loire-atlantique/NANTES/BIOCOOP-NANTES-SAINTE-THERESE",
+     "cp": "44300",
+     "ville": "NANTES"
+    },
+    {
+     "reseau": "5àSec",
+     "lien": "https://www.5asec.fr/fr/magasin/pressing-5-a-sec-toulouse-purpan/",
+     "cp": "31000",
+     "ville": "TOULOUSE"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/dechy/",
+     "cp": "59187",
+     "ville": "Dechy"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/montrouge/",
+     "cp": "92220",
+     "ville": "Bagneux"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/rouen-rive-droite/",
+     "cp": "76000",
+     "ville": "Rouen"
+    }
+   ],
+   "presse": [
+    {
+     "reseau": "Wefit",
+     "titre": "À Changé (72), un ancien adhérent devenu coach ouvre sa salle de sport Wefit.club - Toute la Franchise",
+     "source": "Toute la Franchise",
+     "publie": "Sun, 29 Nov 2026",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbV9EaXpkbEp4cGdsMDYya1kybEhSSUFBOW1WQ3FYVjRPYjAzeUQzaEFqMmVjMTY2TVlmcnh3QzQ5a1FqbWFCZjNwckl5MXZmV3VveW1EdDFLTTVuSkZiMTR3UzQ2eUtNVi1IMURhdjFyd3RpOXVVeldGaGU4SXROTHFodkU5bE1JVGFpXzZ6UlFrdw?oc=5"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "Registre",
+     "date": "2026-11-30",
+     "fournisseur": "AGENCE FRANCAISE DE L'ENERGIE (AFDE)",
+     "siren": "908320203",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/908320203"
+    },
+    {
+     "source": "Registre",
+     "date": "2026-11-30",
+     "fournisseur": "POWER TRIANGLE",
+     "siren": "931463855",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/931463855"
+    }
+   ]
   }
  ],
- "maj": "2026-11-29T05:37+00:00",
+ "maj": "2026-11-30T05:53+00:00",
  "etat": {
+  "ouvertures": "ok",
   "presse": "ok",
   "fournisseurs": "ok",
   "prix": "ok"
