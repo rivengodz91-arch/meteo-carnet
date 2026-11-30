@@ -28,6 +28,10 @@
 47.354,
 9.652
 ],
+"Amadora|Portugal": [
+38.754,
+-9.231
+],
 "Ambato|Ecuador": [
 -1.249,
 -78.617
@@ -465,6 +469,11 @@
 39.909,
 41.277
 ],
+"Estadio La Portada|Chile": null,
+"Estoril|Portugal": [
+38.706,
+-9.398
+],
 "Falkirk|Scotland": [
 56.002,
 -3.785
@@ -596,9 +605,17 @@
 47.283,
 15.967
 ],
+"Heerenveen|Netherlands": [
+52.959,
+5.919
+],
 "Heidenheim|Germany": [
 48.678,
 10.152
+],
+"Herning|Denmark": [
+56.136,
+8.977
 ],
 "Hiroshima|Japan": [
 34.4,
@@ -1126,6 +1143,10 @@
 49.265,
 4.029
 ],
+"Rennes|France": [
+48.111,
+-1.674
+],
 "Ried|Austria": [
 47.997,
 12.966
@@ -1323,6 +1344,10 @@
 -36.725,
 -73.117
 ],
+"Talca|Chile": [
+-35.423,
+-71.65
+],
 "Tbilisi|Georgia": [
 41.691,
 44.834
@@ -1427,6 +1452,14 @@
 "Vigo|Spain": [
 42.233,
 -8.723
+],
+"Vila Nova de Famalicão|Portugal": [
+41.408,
+-8.52
+],
+"Vila do Conde|Portugal": [
+41.353,
+-8.745
 ],
 "Villarreal|Spain": [
 38.726,
