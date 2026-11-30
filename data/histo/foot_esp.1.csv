@@ -1273,3 +1273,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401882790,2026-11-28T15:15Z,Málaga,Athletic Club,3,4,Malaga,Spain,22.0,0,5.8,17.6
 401882793,2026-11-28T17:30Z,Elche,Atlético Madrid,2,3,Elche,Spain,96.0,0,3.6,14.3
 401882789,2026-11-28T20:00Z,Real Madrid,Alavés,1,2,Madrid,Spain,665.0,0,1.3,6.4
+401882787,2026-11-29T13:00Z,Valencia,Osasuna,1,1,Manises,Spain,55.0,0,2.3,16.9
+401882794,2026-11-29T15:15Z,Deportivo,Barcelona,1,5,La Coruña,Spain,1102.0,0,3.8,11.9
+401882795,2026-11-29T17:30Z,Celta Vigo,Villarreal,1,2,Vigo,Spain,86.0,0,9.9,11.7
+401882788,2026-11-29T20:00Z,Real Sociedad,Sevilla,2,4,San Sebastian,Spain,74.0,0,1.3,9.3

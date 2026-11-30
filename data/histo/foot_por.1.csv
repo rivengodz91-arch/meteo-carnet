@@ -1020,3 +1020,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885388,2026-11-28T15:30Z,Moreirense,Santa Clara,0,2,Moreira de Conegos,Portugal,151.0,1.5,11.0,14.4
 401885393,2026-11-28T18:00Z,Académico de Viseu,Alverca,1,2,Viseu,Portugal,469.0,0.3,1.9,13.0
 401885385,2026-11-28T20:30Z,Vitória de Guimaraes,Estrela,1,1,Guimarães,Portugal,189.0,0.1,5.0,12.2
+401885390,2026-11-29T18:00Z,Gil Vicente,Estoril,4,1,Barcelos,Portugal,36.0,0,5.9,11.1
+401885387,2026-11-29T20:30Z,FC Porto,Sporting CP,2,0,Porto,Portugal,91.0,0,4.6,11.6

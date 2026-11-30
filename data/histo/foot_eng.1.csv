@@ -1253,3 +1253,9 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401879227,2026-11-28T15:00Z,Leeds United,Coventry City,3,0,Leeds,England,50.0,1.7,23.6,4.8
 401879226,2026-11-28T15:00Z,Manchester United,Brentford,0,4,Manchester,England,51.0,2.9,26.7,8.7
 401878752,2026-11-28T17:30Z,Ipswich Town,Aston Villa,2,2,Ipswich,England,18.0,0.7,25.7,5.6
+401879229,2026-11-29T12:00Z,Everton,Liverpool,1,1,Liverpool,England,30.0,0,14.8,9.8
+401879231,2026-11-29T14:05Z,Brighton & Hove Albion,Newcastle United,0,1,Falmer,England,97.0,0,15.5,11.1
+401879230,2026-11-29T14:05Z,Crystal Palace,Hull City,2,3,London,England,25.0,0,8.4,10.7
+401879228,2026-11-29T14:05Z,Fulham,AFC Bournemouth,1,2,London,England,25.0,0,8.4,10.7
+401879224,2026-11-29T14:05Z,Sunderland,Tottenham Hotspur,0,2,Sunderland,England,36.0,0,22.7,8.9
+401878753,2026-11-29T16:30Z,Arsenal,Manchester City,2,2,London,England,25.0,0,11.2,9.9

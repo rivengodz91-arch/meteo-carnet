@@ -822,3 +822,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401850697,2026-11-22T15:00Z,Huachipato,Deportes Concepcion,0,0,Talcahuano,Chile,15.0,0,18.4,17.0
 401850693,2026-11-22T21:00Z,Colo Colo,Universidad Católica,3,0,Santiago,Chile,556.0,0,10.3,25.6
 401850705,2026-11-28T21:00Z,Coquimbo Unido,Deportes Limache,3,1,Coquimbo,Chile,22.0,0,10.2,19.5
+401850704,2026-11-29T21:00Z,Deportes Concepcion,Universidad de Chile,1,5,Concepción,Chile,36.0,0,10.3,22.4
+401850702,2026-11-29T21:00Z,Universidad Católica,Huachipato,2,1,Santiago,Chile,556.0,0,12.1,27.0

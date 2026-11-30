@@ -848,3 +848,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401843484,2026-11-22T18:15Z,Sarpsborg FK,Lillestrom,0,2,Sarpsborg,Norway,54.0,0,16.7,-0.2
 401843492,2026-11-28T15:00Z,Bodo/Glimt,KFUM Oslo,6,0,Bodø/Glimt,Norway,,,,
 401843497,2026-11-28T17:00Z,Rosenborg,Molde,2,1,Trondheim,Norway,18.0,0,9.1,-4.2
+401843495,2026-11-29T13:30Z,Fredrikstad,Aalesund,4,3,Fredrikstad,Norway,6.0,0.9,14.3,-0.3
+401843491,2026-11-29T16:00Z,IK Start,Sarpsborg FK,2,1,Kristiansund,Norway,1.0,0.3,12.2,1.1
+401843498,2026-11-29T16:00Z,Sandefjord,Tromso,2,2,Sandefjord,Norway,11.0,2.7,10.3,0.7
+401843494,2026-11-29T16:00Z,SK Brann,Kristiansund BK,2,0,Bergen,Norway,20.0,0.8,18.3,3.1
+401843493,2026-11-29T18:15Z,Viking FK,Vålerenga,7,2,Stavanger,Norway,15.0,0,25.6,4.3

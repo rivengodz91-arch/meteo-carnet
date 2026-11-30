@@ -1365,3 +1365,9 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401841318,2026-11-22T19:00Z,Athletico-PR,Remo,4,2,Curitiba,Brazil,924.0,2.8,11.7,21.8
 401841324,2026-11-22T21:30Z,Fluminense,Mirassol,1,0,Rio de Janeiro,Brazil,12.0,0.4,5.0,27.7
 401841335,2026-11-24T21:00Z,Chapecoense,Palmeiras,3,0,Chapecó,Brazil,668.0,1.1,8.6,20.4
+401841333,2026-11-29T19:00Z,Coritiba,Flamengo,2,2,Curitiba,Brazil,924.0,0.1,12.8,19.5
+401841332,2026-11-29T19:00Z,Vitória,Santos,2,3,Salvador,Brazil,4.0,0,18.6,29.0
+401841334,2026-11-29T21:30Z,Corinthians,Grêmio,3,1,Sao Paulo,Brazil,769.0,0.4,9.3,21.2
+401841331,2026-11-29T21:30Z,Internacional,Red Bull Bragantino,1,0,Porto Alegre,Brazil,46.0,0,17.9,24.6
+401841330,2026-11-29T21:30Z,Mirassol,Athletico-PR,3,0,Mirassol,Brazil,567.0,0.8,5.3,24.0
+401841328,2026-11-29T22:30Z,Atlético-MG,Vasco da Gama,0,2,Belo Horizonte,Brazil,888.0,5.7,3.1,20.3
