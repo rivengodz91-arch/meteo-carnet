@@ -104,6 +104,16 @@
    "quoi": "société cessée (radiée du registre)",
    "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/931463855",
    "vu_le": "2026-11-30"
+  },
+  {
+   "source": "BODACC",
+   "fournisseur_connu": false,
+   "date": "2026-11-29",
+   "fournisseur": "RI ENERGIE",
+   "siren": "910289552",
+   "quoi": "Jugement de conversion en liquidation judiciaire",
+   "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293236",
+   "vu_le": "2026-12-01"
   }
  ]
 }

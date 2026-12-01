@@ -391,11 +391,33 @@
      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/931463855"
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "presse": [
+    {
+     "reseau": "Fitness Park",
+     "titre": "Nouveau Fitness Park à Marseille : le 7ème club ouvre à la Timone - Presse Agence",
+     "source": "Presse Agence",
+     "publie": "Mon, 30 Nov 2026",
+     "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQelhEdW5FNk4zVmlFQXczbm9DQW9Jakp5X2hyYmJHUU5iSV8tZUZObmp6T3VWelFhVlB5Z2FRUzRDdjJOMUxEOTY3U18wa3pseU5kMGxQa3lnVkRMMEdJbWdCRnBaV1o3Z1lvNkFIRVRwdGNXNzg2bldqY1puenEwZDljX2JySDQ0ak9zMDNGanNwRURNM19zMVlLSEZSSzBrX0JkQmthREg?oc=5"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "BODACC",
+     "fournisseur_connu": false,
+     "date": "2026-11-29",
+     "fournisseur": "RI ENERGIE",
+     "siren": "910289552",
+     "quoi": "Jugement de conversion en liquidation judiciaire",
+     "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293236"
+    }
+   ]
   }
  ],
- "maj": "2026-11-30T05:53+00:00",
+ "maj": "2026-12-01T06:53+00:00",
  "etat": {
-  "ouvertures": "ok",
   "presse": "ok",
   "fournisseurs": "ok",
   "prix": "ok"
