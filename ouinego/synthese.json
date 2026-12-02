@@ -414,9 +414,21 @@
      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293236"
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "presse": [
+    {
+     "reseau": "Boulangerie Ange",
+     "titre": "Coutances. L'ouverture de la boulangerie Ange reportée : entre 25 et 30 emplois créés - lamanchelibre.fr",
+     "source": "lamanchelibre.fr",
+     "publie": "Tue, 01 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHU5bkFnbVJCM2YwbGpHYm1NUE9IY2N2Y093SWg5Mi1PYXJaOVM3VFY3QlFoX0RiRFQwLVlxQWFVZkVyVW9tWng2VGtIN1pYa0RTU2JiMU9acWRoMnl6M3dFREhUcVE1ZzFqZVBlTi1rNVNreWx1Q2hqdVJJbU92NkxUZy12NkdLRmxDMWRTaFpiZnJ4emwzeUdWb3I1ZFhBWDd6R2FFMEZQaE9HQWNCdmh3a2RINGQ4c01pLTRNeS1vdUp2U1JubQ?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-12-01T06:53+00:00",
+ "maj": "2026-12-02T06:48+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
