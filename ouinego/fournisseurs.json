@@ -114,6 +114,16 @@
    "quoi": "Jugement de conversion en liquidation judiciaire",
    "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602293236",
    "vu_le": "2026-12-01"
+  },
+  {
+   "source": "BODACC",
+   "fournisseur_connu": false,
+   "date": "2026-12-03",
+   "fournisseur": "EG TECH",
+   "siren": "981364185",
+   "quoi": "Autre jugement et ordonnance",
+   "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323629",
+   "vu_le": "2026-12-03"
   }
  ]
 }

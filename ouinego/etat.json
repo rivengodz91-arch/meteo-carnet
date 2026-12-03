@@ -1,16 +1,16 @@
 {
- "maj": "2026-12-02T06:48+00:00",
+ "maj": "2026-12-03T07:05+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
     "nouveaux": [
      {
-      "reseau": "Boulangerie Ange",
-      "titre": "Coutances. L'ouverture de la boulangerie Ange reportée : entre 25 et 30 emplois créés - lamanchelibre.fr",
-      "source": "lamanchelibre.fr",
-      "publie": "Tue, 01 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTHU5bkFnbVJCM2YwbGpHYm1NUE9IY2N2Y093SWg5Mi1PYXJaOVM3VFY3QlFoX0RiRFQwLVlxQWFVZkVyVW9tWng2VGtIN1pYa0RTU2JiMU9acWRoMnl6M3dFREhUcVE1ZzFqZVBlTi1rNVNreWx1Q2hqdVJJbU92NkxUZy12NkdLRmxDMWRTaFpiZnJ4emwzeUdWb3I1ZFhBWDd6R2FFMEZQaE9HQWNCdmh3a2RINGQ4c01pLTRNeS1vdUp2U1JubQ?oc=5"
+      "reseau": "Biocoop",
+      "titre": "« On ouvre ce jeudi » : un nouveau magasin Biocoop s’implante au cœur de la zone commerciale d’Atlantis à Saint-Herblain - Ouest-France",
+      "source": "Ouest-France",
+      "publie": "Wed, 02 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZ1FpM2JrbjRYd3llejVlaVpTSW4yUnRvdlZNX3VpZXh6UkNrcHdVV2ZhbDh3M1hTMHZXa3RXN1MyUks1SmlMd1h6bllHMmFqMFFzOUU1Z3A2Rkt6Q1UwbDUyc2EtQW45eUxWd3lJQjU0RXplRWRKZXB1WjVlQ2FyM0gzY24zU2Z3a0ZyREEzUnV1V0FVSmp0STVOTmlwVkFQSDZndzJtZEJTbjVqYl9BX1RCYUhtOVc2OTFsWnBEQlFVSVFoMUduRjlmMnZYYUs0WmdZNXE4VkloXzc5WFNBQ3BLa3ZBcC1leURjR1NUQ0NXRnBTX3Jkc2g4N0dpY2NxaG5KX2cyMnhRcy10SHpxd3ZUMlBHbk0zUTJmR1FXaw?oc=5"
      }
     ],
     "requetes_ko": []
@@ -19,7 +19,17 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
+    "alertes": [
+     {
+      "source": "BODACC",
+      "fournisseur_connu": false,
+      "date": "2026-12-03",
+      "fournisseur": "EG TECH",
+      "siren": "981364185",
+      "quoi": "Autre jugement et ordonnance",
+      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323629"
+     }
+    ],
     "fournisseurs_suivis": 1477
    }
   },
@@ -27,12 +37,12 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-02",
-    "moy_7j": 245.4,
-    "moy_30j": 214.6,
-    "moy_365j": 99.0,
+    "dernier_jour": "2026-12-03",
+    "moy_7j": 257.2,
+    "moy_30j": 218.6,
+    "moy_365j": 99.7,
     "seuil_bas_20pct": 41.7,
-    "rang_7j_sur_an_pct": 96,
+    "rang_7j_sur_an_pct": 98,
     "alerte": null
    }
   }
