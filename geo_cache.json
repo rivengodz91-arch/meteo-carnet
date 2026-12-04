@@ -144,6 +144,10 @@
 52.524,
 13.411
 ],
+"Bialystok|Poland": [
+53.133,
+23.164
+],
 "Bielefeld|Germany": [
 52.033,
 8.533
@@ -237,6 +241,10 @@
 51.209,
 3.224
 ],
+"Brussels|Belgium": [
+50.85,
+4.349
+],
 "Brøndby|Denmark": [
 55.645,
 12.41
@@ -244,6 +252,10 @@
 "Bucaramanga|Colombia": [
 7.125,
 -73.119
+],
+"Bucuresti|Romania": [
+44.491,
+26.035
 ],
 "Budapest|Hungary": [
 47.498,
@@ -288,6 +300,10 @@
 "Catanzaro|Italy": [
 38.882,
 16.601
+],
+"Celje|Slovenia": [
+46.231,
+15.26
 ],
 "Cesena|Italy": [
 44.139,
@@ -542,6 +558,10 @@
 51.05,
 3.717
 ],
+"Gibraltar|Gibraltar": [
+36.145,
+-5.353
+],
 "Gijón|Spain": [
 43.536,
 -5.662
@@ -620,6 +640,10 @@
 "Heidenheim|Germany": [
 48.678,
 10.152
+],
+"Helsingborg|Sweden": [
+56.047,
+12.694
 ],
 "Herning|Denmark": [
 56.136,
@@ -995,6 +1019,10 @@
 43.703,
 7.266
 ],
+"Nicosia|Cyprus": [
+35.173,
+33.354
+],
 "Nijmegen|Netherlands": [
 51.843,
 5.853
@@ -1111,6 +1139,10 @@
 50.799,
 -1.091
 ],
+"Poznan|Poland": [
+52.407,
+16.93
+],
 "Prague|Czechia": [
 50.088,
 14.421
@@ -1158,6 +1190,10 @@
 "Ried|Austria": [
 47.997,
 12.966
+],
+"Riga|Latvia": [
+56.946,
+24.106
 ],
 "Rio Maior|Portugal": [
 39.337,
@@ -1292,6 +1328,10 @@
 49.253,
 8.879
 ],
+"Sint-Truiden|Belgium": [
+50.817,
+5.186
+],
 "Sittard|Netherlands": [
 50.998,
 5.869
@@ -1360,6 +1400,10 @@
 -35.423,
 -71.65
 ],
+"Tampere|Finland": [
+61.499,
+23.787
+],
 "Tbilisi|Georgia": [
 41.691,
 44.834
@@ -1367,6 +1411,10 @@
 "Thessaloniki|Greece": [
 40.641,
 22.935
+],
+"Thun|Switzerland": [
+46.751,
+7.622
 ],
 "Tijuana|Mexico": [
 32.503,
@@ -1532,6 +1580,10 @@
 "Wrexham|Wales": [
 53.047,
 -2.991
+],
+"Yerevan|Armenia": [
+40.178,
+44.513
 ],
 "Yokohama|Japan": [
 35.433,
