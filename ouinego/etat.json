@@ -1,35 +1,17 @@
 {
- "maj": "2026-12-03T07:05+00:00",
+ "maj": "2026-12-04T05:43+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "Biocoop",
-      "titre": "« On ouvre ce jeudi » : un nouveau magasin Biocoop s’implante au cœur de la zone commerciale d’Atlantis à Saint-Herblain - Ouest-France",
-      "source": "Ouest-France",
-      "publie": "Wed, 02 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZ1FpM2JrbjRYd3llejVlaVpTSW4yUnRvdlZNX3VpZXh6UkNrcHdVV2ZhbDh3M1hTMHZXa3RXN1MyUks1SmlMd1h6bllHMmFqMFFzOUU1Z3A2Rkt6Q1UwbDUyc2EtQW45eUxWd3lJQjU0RXplRWRKZXB1WjVlQ2FyM0gzY24zU2Z3a0ZyREEzUnV1V0FVSmp0STVOTmlwVkFQSDZndzJtZEJTbjVqYl9BX1RCYUhtOVc2OTFsWnBEQlFVSVFoMUduRjlmMnZYYUs0WmdZNXE4VkloXzc5WFNBQ3BLa3ZBcC1leURjR1NUQ0NXRnBTX3Jkc2g4N0dpY2NxaG5KX2cyMnhRcy10SHpxd3ZUMlBHbk0zUTJmR1FXaw?oc=5"
-     }
-    ],
+    "nouveaux": [],
     "requetes_ko": []
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "BODACC",
-      "fournisseur_connu": false,
-      "date": "2026-12-03",
-      "fournisseur": "EG TECH",
-      "siren": "981364185",
-      "quoi": "Autre jugement et ordonnance",
-      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323629"
-     }
-    ],
+    "alertes": [],
     "fournisseurs_suivis": 1477
    }
   },
@@ -37,10 +19,10 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-03",
-    "moy_7j": 257.2,
-    "moy_30j": 218.6,
-    "moy_365j": 99.7,
+    "dernier_jour": "2026-12-04",
+    "moy_7j": 271.3,
+    "moy_30j": 223.6,
+    "moy_365j": 100.6,
     "seuil_bas_20pct": 41.7,
     "rang_7j_sur_an_pct": 98,
     "alerte": null
