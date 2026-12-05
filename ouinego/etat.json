@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T05:43+00:00",
+ "maj": "2026-12-05T05:36+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
@@ -19,10 +19,10 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-04",
-    "moy_7j": 271.3,
-    "moy_30j": 223.6,
-    "moy_365j": 100.6,
+    "dernier_jour": "2026-12-05",
+    "moy_7j": 279.4,
+    "moy_30j": 223.9,
+    "moy_365j": 101.1,
     "seuil_bas_20pct": 41.7,
     "rang_7j_sur_an_pct": 98,
     "alerte": null
