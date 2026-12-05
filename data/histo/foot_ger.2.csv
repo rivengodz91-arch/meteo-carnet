@@ -847,3 +847,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885042,2026-11-29T12:30Z,1. FC Magdeburg,Energie Cottbus,2,1,Magdeburg,Germany,47.0,0,15.5,0.8
 401885040,2026-11-29T12:30Z,SpVgg Greuther Fürth,Arminia Bielefeld,0,0,Fürth,Germany,302.0,0,14.5,0.9
 401885041,2026-11-29T12:30Z,TSV Eintracht Braunschweig,VfL Wolfsburg,1,1,Braunschweig,Germany,72.0,0,9.2,2.1
+401885031,2026-12-04T17:30Z,Arminia Bielefeld,Dynamo Dresden,0,0,Bielefeld,Germany,111.0,0,7.5,5.3
+401885030,2026-12-04T17:30Z,Energie Cottbus,VfL Osnabruck,2,1,Cottbus,Germany,80.0,0,3.2,-0.8

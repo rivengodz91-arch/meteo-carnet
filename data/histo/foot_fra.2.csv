@@ -1108,3 +1108,9 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401876684,2026-11-21T19:00Z,Stade de Reims,Saint-Étienne,0,1,Reims,France,88.0,0,10.6,7.0
 401876686,2026-11-23T19:45Z,Nantes,Grenoble,1,0,Nantes,France,19.0,0,2.7,8.2
 401876683,2026-11-23T19:45Z,Sochaux,Dunkerque,2,3,Montbéliard,France,327.0,0.2,12.3,1.3
+401876682,2026-12-04T19:00Z,Annecy,Stade Laval,3,3,Annecy,France,452.0,0,3.6,2.8
+401876681,2026-12-04T19:00Z,Boulogne,Pau,4,3,Boulogne,France,74.0,0,7.7,6.8
+401876680,2026-12-04T19:00Z,Clermont Foot,Metz,0,3,Clermont,France,406.0,0,1.5,4.2
+401876679,2026-12-04T19:00Z,Dijon FCO,Sochaux,0,0,Dijon,France,240.0,0,2.9,3.0
+401876677,2026-12-04T19:00Z,Grenoble,Guingamp,1,2,Grenoble,France,218.0,0,0.6,5.5
+401876676,2026-12-04T19:00Z,Montpellier,Nantes,1,1,Montpellier,France,55.0,0,6.0,8.2
