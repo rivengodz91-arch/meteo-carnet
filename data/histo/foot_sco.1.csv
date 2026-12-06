@@ -602,3 +602,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878323,2026-12-02T19:45Z,Kilmarnock,Hibernian,1,2,Kilmarnock,Scotland,39.0,0,4.2,5.7
 401878322,2026-12-02T19:45Z,Rangers,Dundee United,3,0,Glasgow,Scotland,40.0,0,5.3,3.5
 401878321,2026-12-02T19:45Z,St Johnstone,St Mirren,1,4,Perth,Scotland,34.0,0,9.1,15.7
+401878320,2026-12-05T15:00Z,Aberdeen,Dundee United,1,2,Aberdeen,Scotland,13.0,0,19.6,8.0
+401878319,2026-12-05T15:00Z,Celtic,St Johnstone,5,1,Glasgow,Scotland,40.0,0,8.6,8.6
+401878318,2026-12-05T15:00Z,Dundee,Falkirk,1,0,Dundee,Scotland,77.0,0,6.8,8.6
+401878316,2026-12-05T15:00Z,Motherwell,Kilmarnock,0,1,Motherwell,Scotland,87.0,0,20.1,19.8
+401878315,2026-12-05T17:30Z,St Mirren,Heart of Midlothian,0,5,Paisley,Scotland,50.0,0,8.0,6.1

@@ -1114,3 +1114,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401876679,2026-12-04T19:00Z,Dijon FCO,Sochaux,0,0,Dijon,France,240.0,0,2.9,3.0
 401876677,2026-12-04T19:00Z,Grenoble,Guingamp,1,2,Grenoble,France,218.0,0,0.6,5.5
 401876676,2026-12-04T19:00Z,Montpellier,Nantes,1,1,Montpellier,France,55.0,0,6.0,8.2
+401876678,2026-12-05T13:00Z,Dunkerque,Red Star FC 93,3,2,Dunkerque,France,-3.0,0,5.4,7.4
+401876674,2026-12-05T19:45Z,Saint-Étienne,AS Nancy Lorraine,0,0,Saint-Etienne,France,529.0,0,3.4,2.8

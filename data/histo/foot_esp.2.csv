@@ -1576,3 +1576,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401883105,2026-11-29T17:30Z,Cádiz,Córdoba,1,3,La Línea de la Concepción,Spain,4.0,0,4.5,15.1
 401883106,2026-11-29T20:00Z,Almería,Sporting Gijón,1,0,Almería,Spain,21.0,0,1.7,11.5
 401883303,2026-11-30T19:30Z,Real Oviedo,RC Celta Fortuna,2,2,Oviedo,Spain,,,,
+401883096,2026-12-05T13:00Z,Real Sociedad II,Leganés,2,0,San Sebastian,Spain,74.0,0,5.4,15.2
+401882291,2026-12-05T15:15Z,CD Sabadell,Eibar,0,0,Sabadell,Spain,187.0,0,3.6,13.7
+401882294,2026-12-05T17:30Z,FC Andorra,Real Oviedo,1,0,Encamp,Andorra,1257.0,1.6,2.3,5.2
+401883095,2026-12-05T20:00Z,Tenerife,Eldense,1,1,Santa Cruz de Tenerife,Spain,10.0,0,5.1,18.5

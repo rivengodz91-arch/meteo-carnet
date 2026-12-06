@@ -1025,3 +1025,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885386,2026-11-30T20:15Z,Benfica,FC Famalicao,4,0,Lisbon,Portugal,68.0,0,6.9,12.3
 401885391,2026-11-30T20:15Z,Casa Pia,Braga,1,1,Rio Maior,Portugal,,,,
 401885376,2026-12-04T20:15Z,Sporting CP,Maritimo,3,2,Lisbon,Portugal,68.0,0,11.7,13.2
+401885379,2026-12-05T15:30Z,C.D. Nacional,Benfica,0,4,Funchal,Portugal,280.0,0,7.5,18.0
+401885377,2026-12-05T18:00Z,Santa Clara,FC Porto,2,2,Ponta Delgada,Portugal,12.0,1.1,27.9,19.2
+401885382,2026-12-05T20:30Z,Braga,Arouca,3,2,Braga,Portugal,190.0,0,1.8,8.8

@@ -824,3 +824,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401850705,2026-11-28T21:00Z,Coquimbo Unido,Deportes Limache,3,1,Coquimbo,Chile,22.0,0,10.2,19.5
 401850704,2026-11-29T21:00Z,Deportes Concepcion,Universidad de Chile,1,5,Concepción,Chile,36.0,0,10.3,22.4
 401850702,2026-11-29T21:00Z,Universidad Católica,Huachipato,2,1,Santiago,Chile,556.0,0,12.1,27.0
+401850709,2026-12-05T21:00Z,Deportes Limache,Deportes Concepcion,1,0,Quillota,Chile,128.0,0,14.6,22.9
+401850710,2026-12-05T21:00Z,Huachipato,Ñublense,1,1,Talcahuano,Chile,15.0,0.5,20.7,18.3
+401850715,2026-12-05T21:00Z,La Serena,Audax Italiano,0,0,Estadio La Portada,Chile,,,,
+401850713,2026-12-05T21:00Z,Palestino,Everton CD,0,3,Santiago,Chile,556.0,0,11.1,25.0

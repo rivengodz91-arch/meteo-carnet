@@ -535,3 +535,4 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401892135,2026-11-21T08:40Z,Brisbane Roar FC,Sydney FC,0,0,Queensland,Australia,-9999.0,0,25.4,25.9
 401892133,2026-11-27T08:40Z,Macarthur FC,Melbourne City FC,2,0,Sydney,Australia,58.0,0,21.2,22.4
 401892132,2026-11-28T08:40Z,Central Coast Mariners FC,Auckland FC,2,3,New South Wales,Australia,-9999.0,0,6.4,28.4
+401892130,2026-12-05T08:40Z,Western Sydney Wanderers FC,Perth Glory FC,1,0,Sydney,Australia,58.0,0,11.4,23.5

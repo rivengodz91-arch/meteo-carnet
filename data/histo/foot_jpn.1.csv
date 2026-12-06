@@ -1258,3 +1258,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401877538,2026-11-29T06:00Z,Nagoya Grampus,Avispa Fukuoka,1,0,Toyota,Japan,55.0,0,20.1,10.7
 401877524,2026-11-29T07:00Z,Machida Zelvia,Tokyo Verdy 1969,4,1,Tokyo,Japan,44.0,0,16.5,10.9
 401877522,2026-12-04T09:30Z,FC Tokyo,Kawasaki Frontale,1,0,Tokyo,Japan,44.0,0,10.1,13.5
+401877513,2026-12-05T05:00Z,Tokyo Verdy 1969,Kyoto Sanga,1,0,Tokyo,Japan,44.0,0,2.4,16.5
+401877515,2026-12-05T05:00Z,Urawa Red Diamonds,Nagoya Grampus,0,0,Saitama,Japan,16.0,0,3.0,15.1
+401877520,2026-12-05T06:00Z,Cerezo Osaka,Mito Hollyhock,1,1,Osaka,Japan,4.0,0,1.5,16.4
+401877509,2026-12-05T06:00Z,V-Varen Nagasaki,Shimizu S-Pulse,2,2,Nagasaki,Japan,15.0,0,21.3,21.1

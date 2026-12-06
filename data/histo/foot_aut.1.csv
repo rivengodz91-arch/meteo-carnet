@@ -668,3 +668,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401881741,2026-11-29T13:30Z,SV Josko Ried,TSV Hartberg,0,0,Ried,Austria,468.0,0,4.8,-2.0
 401881742,2026-11-29T16:00Z,RB Salzburg,LASK Linz,1,1,Salzburg,Austria,424.0,0,0.6,-3.3
 401881732,2026-12-04T18:30Z,SC Rheindorf Altach,RB Salzburg,1,6,Altach,Austria,413.0,0,1.1,-1.2
+401881735,2026-12-05T16:00Z,TSV Hartberg,Grazer AK,1,2,Hartberg,Austria,396.0,0,4.7,-3.8
+401881736,2026-12-05T18:30Z,Rapid Vienna,LASK Linz,0,1,Wien,Austria,876.0,0,9.5,-4.6

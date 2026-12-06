@@ -1281,3 +1281,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401882698,2026-12-02T18:00Z,Real Sociedad,Real Madrid,0,4,San Sebastian,Spain,74.0,0,5.1,10.3
 401882700,2026-12-02T20:30Z,Barcelona,Atlético Madrid,2,1,Barcelona,Spain,15.0,0,2.7,11.2
 401882786,2026-12-04T20:00Z,Alavés,Espanyol,2,2,Vitoria-Gasteiz,Spain,547.0,0,3.5,2.2
+401882780,2026-12-05T13:00Z,Racing Santander,Deportivo,1,2,Santander,Spain,1.0,0,6.4,14.9
+401882779,2026-12-05T15:15Z,Rayo Vallecano,Levante,2,1,Madrid,Spain,665.0,0,3.4,8.6
+401882777,2026-12-05T17:30Z,Villarreal,Real Sociedad,3,1,Villarreal,Spain,42.0,0,6.4,10.8
+401882783,2026-12-05T20:00Z,Barcelona,Celta Vigo,4,1,Barcelona,Spain,15.0,0,0.4,12.7
