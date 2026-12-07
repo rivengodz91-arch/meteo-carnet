@@ -124,6 +124,24 @@
    "quoi": "Autre jugement et ordonnance",
    "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323629",
    "vu_le": "2026-12-03"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-07",
+   "fournisseur": "SWISSCHARGE.CH",
+   "siren": "991000621",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/991000621",
+   "vu_le": "2026-12-07"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-07",
+   "fournisseur": "THOMAS FINOT",
+   "siren": "929220804",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/929220804",
+   "vu_le": "2026-12-07"
   }
  ]
 }

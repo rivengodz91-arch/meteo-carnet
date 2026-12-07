@@ -449,10 +449,64 @@
      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602323629"
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "ouvertures": [
+    {
+     "reseau": "Biocoop",
+     "lien": "https://www.biocoop.fr/pays-de-la-loire/loire-atlantique/SAINT-HERBLAIN/BIOCOOP-NANTES-ATLANTIS",
+     "cp": "44800",
+     "ville": "SAINT-HERBLAIN"
+    },
+    {
+     "reseau": "Biocoop",
+     "lien": "https://www.biocoop.fr/provence-alpes-cote-d-azur/bouches-du-rhone/AIX-EN-PROVENCE/BIOCOOP-LA-COUMPAGNIE",
+     "cp": "13090",
+     "ville": "AIX EN PROVENCE"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/oullins/",
+     "cp": "69310",
+     "ville": "Oullins"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/villiers-le-bel/",
+     "cp": "95400",
+     "ville": "Villiers le Bel"
+    },
+    {
+     "reseau": "L'Orange Bleue",
+     "lien": "https://www.lorangebleue.fr/clubs/freneuse/",
+     "cp": "78840",
+     "ville": "FRENEUSE"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "Registre",
+     "date": "2026-12-07",
+     "fournisseur": "SWISSCHARGE.CH",
+     "siren": "991000621",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/991000621"
+    },
+    {
+     "source": "Registre",
+     "date": "2026-12-07",
+     "fournisseur": "THOMAS FINOT",
+     "siren": "929220804",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/929220804"
+    }
+   ]
   }
  ],
- "maj": "2026-12-06T05:37+00:00",
+ "maj": "2026-12-07T05:52+00:00",
  "etat": {
+  "ouvertures": "ok",
   "presse": "ok",
   "fournisseurs": "ok",
   "prix": "ok"
