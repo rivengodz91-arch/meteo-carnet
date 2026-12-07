@@ -1148,3 +1148,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401888232,2026-12-05T10:30Z,Konyaspor,Gaziantep FK,2,0,Konya,Türkiye,1030.0,0,6.9,1.9
 401888365,2026-12-05T13:00Z,Amed SFK,Alanyaspor,1,1,Diyarbakir,Türkiye,674.0,0.8,3.6,9.5
 401888234,2026-12-05T16:00Z,Istanbul Basaksehir,Fenerbahce,2,2,Istanbul,Türkiye,39.0,0,20.0,5.2
+401888229,2026-12-06T10:30Z,Erzurum BB,Kocaelispor,2,2,Erzurum,Türkiye,1914.0,0.2,5.1,-1.6
+401888230,2026-12-06T13:00Z,Besiktas,Samsunspor,6,2,Istanbul,Türkiye,39.0,0.2,26.3,4.2
+401888233,2026-12-06T13:00Z,Genclerbirligi,Eyupspor,0,0,Ankara,Türkiye,850.0,0.1,9.8,2.3
+401888366,2026-12-06T16:00Z,Trabzonspor,Çorum FK,3,0,Trabzon,Türkiye,39.0,1.2,5.6,5.3

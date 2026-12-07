@@ -1272,3 +1272,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401874975,2026-12-05T14:00Z,Monza,Como,2,0,Monza,Italy,162.0,0,2.9,7.5
 401875023,2026-12-05T17:00Z,Frosinone,Internazionale,4,4,Frosinone,Italy,291.0,0,0.4,6.2
 401874788,2026-12-05T19:45Z,Napoli,Lecce,0,1,Napoli,Italy,58.0,0,4.5,7.7
+401875017,2026-12-06T11:30Z,Genoa,Torino,2,2,Genova,Italy,3.0,0,9.2,7.1
+401875029,2026-12-06T14:00Z,Lazio,Atalanta,2,2,Roma,Italy,576.0,0,6.6,-4.7
+401875006,2026-12-06T17:00Z,Juventus,Udinese,4,0,Torino,Italy,239.0,0,0.4,2.7
+401874995,2026-12-06T19:45Z,AC Milan,Parma,1,0,Milano,Italy,635.0,0,6.2,0.2

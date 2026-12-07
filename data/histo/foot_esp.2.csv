@@ -1580,3 +1580,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401882291,2026-12-05T15:15Z,CD Sabadell,Eibar,0,0,Sabadell,Spain,187.0,0,3.6,13.7
 401882294,2026-12-05T17:30Z,FC Andorra,Real Oviedo,1,0,Encamp,Andorra,1257.0,1.6,2.3,5.2
 401883095,2026-12-05T20:00Z,Tenerife,Eldense,1,1,Santa Cruz de Tenerife,Spain,10.0,0,5.1,18.5
+401883302,2026-12-06T13:00Z,RC Celta Fortuna,Mallorca,0,1,Vigo,Spain,86.0,0,4.4,14.5
+401883099,2026-12-06T15:15Z,Castellón,Almería,2,0,Castellón,Spain,30.0,0.1,19.7,13.9
+401882292,2026-12-06T17:30Z,Ceuta,Albacete,0,0,Ceuta,Spain,22.0,0.2,11.2,15.3
+401882290,2026-12-06T17:30Z,Sporting Gijón,Granada,0,0,Gijón,Spain,22.0,0,14.5,11.2
+401883097,2026-12-06T20:00Z,Girona,Real Valladolid,2,0,Girona,Spain,81.0,0,7.1,7.4

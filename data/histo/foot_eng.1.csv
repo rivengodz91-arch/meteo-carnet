@@ -1276,3 +1276,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401879210,2026-12-05T16:35Z,Manchester United,Coventry City,3,1,Manchester,England,51.0,0,6.3,10.5
 401878747,2026-12-05T17:30Z,Nottingham Forest,Brighton & Hove Albion,0,0,Nottingham,England,46.0,0,4.5,9.5
 401879214,2026-12-05T20:00Z,Brentford,Manchester City,1,1,Brentford,England,396.0,0.9,4.2,1.5
+401879212,2026-12-06T14:00Z,Everton,Fulham,2,2,Liverpool,England,30.0,0,6.2,10.2
+401878748,2026-12-06T14:00Z,Newcastle United,Sunderland,0,1,Newcastle-upon-Tyne,England,54.0,0,7.8,8.0
+401879209,2026-12-06T16:30Z,Tottenham Hotspur,Arsenal,1,1,London,England,25.0,0,6.6,8.8

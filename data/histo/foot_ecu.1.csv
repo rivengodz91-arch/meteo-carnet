@@ -977,3 +977,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401921360,2026-12-05T19:00Z,Manta F.C.,Mushuc Runa,3,4,Manta,Ecuador,3.0,0,13.9,28.9
 401921315,2026-12-05T21:30Z,Aucas,Universidad Católica (Quito),0,0,Quito,Ecuador,2854.0,6.0,3.8,14.2
 401921316,2026-12-05T21:30Z,Liga de Quito,Independiente del Valle,2,1,Quito,Ecuador,2854.0,6.0,3.8,14.2
+401921358,2026-12-06T19:00Z,Deportivo Cuenca,Delfín,1,0,Cuenca,Ecuador,2484.0,4.3,6.8,18.9
+401921359,2026-12-06T19:00Z,Técnico Universitario,Orense,1,0,Ambato,Ecuador,2597.0,0.5,4.3,18.9
+401921314,2026-12-06T21:30Z,Barcelona SC,Macará,2,1,Quito,Ecuador,2854.0,3.9,5.3,12.9

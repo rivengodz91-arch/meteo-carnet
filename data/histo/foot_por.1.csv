@@ -1028,3 +1028,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885379,2026-12-05T15:30Z,C.D. Nacional,Benfica,0,4,Funchal,Portugal,280.0,0,7.5,18.0
 401885377,2026-12-05T18:00Z,Santa Clara,FC Porto,2,2,Ponta Delgada,Portugal,12.0,1.1,27.9,19.2
 401885382,2026-12-05T20:30Z,Braga,Arouca,3,2,Braga,Portugal,190.0,0,1.8,8.8
+401885383,2026-12-06T15:30Z,Estrela,Gil Vicente,1,0,Amadora,Portugal,138.0,0,10.2,14.2
+401885378,2026-12-06T15:30Z,Rio Ave,Casa Pia,2,2,Vila do Conde,Portugal,12.0,0,8.9,16.1
+401885381,2026-12-06T18:00Z,Estoril,Vitória de Guimaraes,0,0,Estoril,Portugal,24.0,0,12.5,13.2
+401885380,2026-12-06T20:30Z,FC Famalicao,Académico de Viseu,3,1,Vila Nova de Famalicão,Portugal,96.0,0,8.4,8.1

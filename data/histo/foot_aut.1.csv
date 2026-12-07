@@ -670,3 +670,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401881732,2026-12-04T18:30Z,SC Rheindorf Altach,RB Salzburg,1,6,Altach,Austria,413.0,0,1.1,-1.2
 401881735,2026-12-05T16:00Z,TSV Hartberg,Grazer AK,1,2,Hartberg,Austria,396.0,0,4.7,-3.8
 401881736,2026-12-05T18:30Z,Rapid Vienna,LASK Linz,0,1,Wien,Austria,876.0,0,9.5,-4.6
+401881734,2026-12-06T13:30Z,SV Josko Ried,WSG Swarovski Tirol,4,2,Ried,Austria,468.0,0,3.7,-1.8
+401881733,2026-12-06T13:30Z,Wolfsberger,Austria Lustenau,5,1,Wolfsberg,Austria,461.0,0,4.5,1.4
+401881737,2026-12-06T16:00Z,SK Sturm Graz,Austria Vienna,1,0,Graz,Austria,362.0,0,4.0,-3.8

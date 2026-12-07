@@ -857,3 +857,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401843502,2026-12-04T18:00Z,Molde,Viking FK,3,5,Molde,Norway,3.0,0,2.9,2.8
 401843506,2026-12-05T15:00Z,Aalesund,Bodo/Glimt,1,4,Aalesunds,Norway,,,,
 401843500,2026-12-05T17:00Z,Vålerenga,Rosenborg,3,3,Oslo,Norway,26.0,0,9.0,1.2
+401843501,2026-12-06T13:30Z,Sarpsborg FK,SK Brann,3,2,Sarpsborg,Norway,54.0,0,0.8,1.6
+401843504,2026-12-06T16:00Z,KFUM Oslo,Fredrikstad,2,1,Oslo,Norway,26.0,0,0.8,-1.5
+401843503,2026-12-06T16:00Z,Kristiansund BK,Lillestrom,4,0,Kristiansund,Norway,1.0,0.7,27.6,6.9
+401843499,2026-12-06T16:00Z,Tromso,IK Start,5,0,Tromsø,Norway,-9999.0,3.8,14.1,-0.4
+401843505,2026-12-06T18:15Z,Hamarkameratene,Sandefjord,3,3,Hamar,Norway,137.0,0,1.0,-1.7

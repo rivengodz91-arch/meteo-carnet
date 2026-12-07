@@ -828,3 +828,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401850710,2026-12-05T21:00Z,Huachipato,Ñublense,1,1,Talcahuano,Chile,15.0,0.5,20.7,18.3
 401850715,2026-12-05T21:00Z,La Serena,Audax Italiano,0,0,Estadio La Portada,Chile,,,,
 401850713,2026-12-05T21:00Z,Palestino,Everton CD,0,3,Santiago,Chile,556.0,0,11.1,25.0
+401850711,2026-12-06T15:00Z,Universidad de Concepción,Universidad Católica,0,3,Concepción,Chile,36.0,0.3,16.0,19.0
+401850708,2026-12-06T21:00Z,Cobresal,Colo Colo,1,0,El Salvador,Chile,694.0,0,9.6,30.6
+401850712,2026-12-06T21:00Z,O'Higgins,Coquimbo Unido,2,1,Rancagua,Chile,520.0,0.3,9.7,24.2
+401850714,2026-12-06T21:00Z,Universidad de Chile,Unión La Calera,0,1,Talca,Chile,112.0,0,11.5,25.0

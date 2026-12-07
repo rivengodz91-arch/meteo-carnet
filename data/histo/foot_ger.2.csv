@@ -853,3 +853,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885034,2026-12-05T12:00Z,Kaiserslautern,SpVgg Greuther Fürth,3,2,Kaiserslautern,Germany,240.0,0,11.7,2.5
 401885032,2026-12-05T12:00Z,Karlsruher SC,Holstein Kiel,0,1,Karlsruhe,Germany,118.0,0,12.0,3.0
 401885036,2026-12-05T19:30Z,Hannover 96,Hertha Berlin,3,3,Hannover,Germany,57.0,0,4.9,-1.7
+401885037,2026-12-06T12:30Z,St. Pauli,1. FC Heidenheim 1846,2,1,Hamburg Norderstedt,Germany,,,,
+401885035,2026-12-06T12:30Z,SV Darmstadt 98,TSV Eintracht Braunschweig,1,0,Darmstadt,Germany,148.0,0,4.7,0.8
+401885038,2026-12-06T12:30Z,VfL Wolfsburg,1. FC Magdeburg,0,3,Wolfsburg,Germany,65.0,0,7.0,-2.5
