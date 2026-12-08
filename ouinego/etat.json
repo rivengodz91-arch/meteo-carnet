@@ -1,105 +1,25 @@
 {
- "maj": "2026-12-07T05:52+00:00",
+ "maj": "2026-12-08T05:37+00:00",
  "robots": {
-  "ouvertures": {
-   "statut": "ok",
-   "resultat": {
-    "reseaux": {
-     "Boulangerie Ange": {
-      "statut": "ok",
-      "magasins": 333,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Biocoop": {
-      "statut": "ok",
-      "magasins": 726,
-      "nouveaux": 2,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 1
-     },
-     "5àSec": {
-      "statut": "ok",
-      "magasins": 197,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Tutti Pizza": {
-      "statut": "ok",
-      "magasins": 73,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Moustache Glaces": {
-      "statut": "ok",
-      "magasins": 51,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Fitness Park": {
-      "statut": "ok",
-      "magasins": 866,
-      "nouveaux": 2,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Keep Cool": {
-      "statut": "ok",
-      "magasins": 246,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "L'Orange Bleue": {
-      "statut": "ok",
-      "magasins": 405,
-      "nouveaux": 1,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     }
-    },
-    "nouveaux": [
-     {
-      "reseau": "Biocoop",
-      "lien": "https://www.biocoop.fr/pays-de-la-loire/loire-atlantique/SAINT-HERBLAIN/BIOCOOP-NANTES-ATLANTIS",
-      "cp": "44800",
-      "ville": "SAINT-HERBLAIN"
-     },
-     {
-      "reseau": "Biocoop",
-      "lien": "https://www.biocoop.fr/provence-alpes-cote-d-azur/bouches-du-rhone/AIX-EN-PROVENCE/BIOCOOP-LA-COUMPAGNIE",
-      "cp": "13090",
-      "ville": "AIX EN PROVENCE"
-     },
-     {
-      "reseau": "Fitness Park",
-      "lien": "https://www.fitnesspark.fr/club/oullins/",
-      "cp": "69310",
-      "ville": "Oullins"
-     },
-     {
-      "reseau": "Fitness Park",
-      "lien": "https://www.fitnesspark.fr/club/villiers-le-bel/",
-      "cp": "95400",
-      "ville": "Villiers le Bel"
-     },
-     {
-      "reseau": "L'Orange Bleue",
-      "lien": "https://www.lorangebleue.fr/clubs/freneuse/",
-      "cp": "78840",
-      "ville": "FRENEUSE"
-     }
-    ]
-   }
-  },
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [],
+    "nouveaux": [
+     {
+      "reseau": "Fitness Park",
+      "titre": "Fitness Park ouvre son 7ème club à Marseille dans le quartier de la Timone - Petites Affiches",
+      "source": "Petites Affiches",
+      "publie": "Mon, 07 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHdteG5pZTNfcmFsQ2tIOWU1SUctZFdOTkdaMU5jdTk0RE1Ndk12cWp2Y0FkeVBMd0NnVkV6ZVh0NV8tMDc5c0dOeHQ1NjRFaUc4ZHdERkluRFB4dmJ2RWNNczBZdVlpeGhZYVZnMnF4TlBIRHJRSk5BcnJHaThqd0lSTjhiajdhTmlfV28yNnJlWXdpVlhmV3czdkpfTWNjVmNMVA?oc=5"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "titre": "Les Boulangeries Ange ouvrent une nouvelle enseigne à Toulouse - Radio France",
+      "source": "Radio France",
+      "publie": "Mon, 07 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0ptSTc2OVhNcnFIWVdicmhKdEc3eFNwVXh3M29HbVloSElkeFR0ZGxDR2pXSERDRnVmYUpvU01EeFpXSUJBZktoOXVlLTA1cy1yaVp5U3hGa2prYUNEOU5UdEpjbFJidnVCQ0FNMUt0TG01QnE4XzV0RFppSDZVLWZnMW1ZMVlMaHphT2ZvS1dQZTB6R0dtV3poUGc3WDJaVDhVTEVTMXlLUjBaaTVJMXhUcWZuVVZrMkFOYVY4VVZ5WFgxNjI1VEJFa3RmWmtmQ0E?oc=5"
+     }
+    ],
     "requetes_ko": []
    }
   },
@@ -108,38 +28,26 @@
    "resultat": {
     "alertes": [
      {
-      "source": "Registre",
-      "date": "2026-12-07",
-      "fournisseur": "SWISSCHARGE.CH",
-      "siren": "991000621",
-      "quoi": "société cessée (radiée du registre)",
-      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/991000621"
-     },
-     {
-      "source": "Registre",
-      "date": "2026-12-07",
-      "fournisseur": "THOMAS FINOT",
-      "siren": "929220804",
-      "quoi": "société cessée (radiée du registre)",
-      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/929220804"
+      "source": "Presse",
+      "date": "2026-12-08",
+      "fournisseur": "",
+      "quoi": "Woolworths suspend ses services en ligne après un nouvel incident cybernétique - Investing.com France",
+      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGhuaWZvTEpLamJIMmxycUZWWDAxOFBLQnRyeHlRMjhNX01pUHE3YkdBbTFsSnlRSVBBTDU1dXdFSEUwNHNfSW9LcWhUT2RhZ1l3TVQycGhVZ2JreHF6N29sX1NLRUxIQmE5b21hUk5YcGt3aUpUbHB2cG1wN21vdHhKTXRmNlgxZ2VCV3Jsa25icmJuTGdjajhOdXF2ZWgzaFZkZmxncGp0WThNa1ZxUTU5UXpKMHJVY3JpQXlGSXBneVJ6VmZjNU1fWXB2dk0?oc=5"
      }
     ],
-    "fournisseurs_suivis": 1476,
-    "erreurs": [
-     "presse: HTTP Error 429: Too Many Requests"
-    ]
+    "fournisseurs_suivis": 1476
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-07",
-    "moy_7j": 296.7,
-    "moy_30j": 224.8,
-    "moy_365j": 102.4,
-    "seuil_bas_20pct": 42.5,
-    "rang_7j_sur_an_pct": 98,
+    "dernier_jour": "2026-12-08",
+    "moy_7j": 303.7,
+    "moy_30j": 225.4,
+    "moy_365j": 103.1,
+    "seuil_bas_20pct": 44.0,
+    "rang_7j_sur_an_pct": 99,
     "alerte": null
    }
   }

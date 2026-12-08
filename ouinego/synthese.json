@@ -502,11 +502,38 @@
      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/929220804"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "presse": [
+    {
+     "reseau": "Fitness Park",
+     "titre": "Fitness Park ouvre son 7ème club à Marseille dans le quartier de la Timone - Petites Affiches",
+     "source": "Petites Affiches",
+     "publie": "Mon, 07 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHdteG5pZTNfcmFsQ2tIOWU1SUctZFdOTkdaMU5jdTk0RE1Ndk12cWp2Y0FkeVBMd0NnVkV6ZVh0NV8tMDc5c0dOeHQ1NjRFaUc4ZHdERkluRFB4dmJ2RWNNczBZdVlpeGhZYVZnMnF4TlBIRHJRSk5BcnJHaThqd0lSTjhiajdhTmlfV28yNnJlWXdpVlhmV3czdkpfTWNjVmNMVA?oc=5"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "titre": "Les Boulangeries Ange ouvrent une nouvelle enseigne à Toulouse - Radio France",
+     "source": "Radio France",
+     "publie": "Mon, 07 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0ptSTc2OVhNcnFIWVdicmhKdEc3eFNwVXh3M29HbVloSElkeFR0ZGxDR2pXSERDRnVmYUpvU01EeFpXSUJBZktoOXVlLTA1cy1yaVp5U3hGa2prYUNEOU5UdEpjbFJidnVCQ0FNMUt0TG01QnE4XzV0RFppSDZVLWZnMW1ZMVlMaHphT2ZvS1dQZTB6R0dtV3poUGc3WDJaVDhVTEVTMXlLUjBaaTVJMXhUcWZuVVZrMkFOYVY4VVZ5WFgxNjI1VEJFa3RmWmtmQ0E?oc=5"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "Presse",
+     "date": "2026-12-08",
+     "fournisseur": "",
+     "quoi": "Woolworths suspend ses services en ligne après un nouvel incident cybernétique - Investing.com France",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGhuaWZvTEpLamJIMmxycUZWWDAxOFBLQnRyeHlRMjhNX01pUHE3YkdBbTFsSnlRSVBBTDU1dXdFSEUwNHNfSW9LcWhUT2RhZ1l3TVQycGhVZ2JreHF6N29sX1NLRUxIQmE5b21hUk5YcGt3aUpUbHB2cG1wN21vdHhKTXRmNlgxZ2VCV3Jsa25icmJuTGdjajhOdXF2ZWgzaFZkZmxncGp0WThNa1ZxUTU5UXpKMHJVY3JpQXlGSXBneVJ6VmZjNU1fWXB2dk0?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-12-07T05:52+00:00",
+ "maj": "2026-12-08T05:37+00:00",
  "etat": {
-  "ouvertures": "ok",
   "presse": "ok",
   "fournisseurs": "ok",
   "prix": "ok"
