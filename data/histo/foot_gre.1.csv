@@ -799,3 +799,4 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401896716,2026-12-06T15:30Z,Panathinaikos,Aris,2,0,Athens,Greece,70.0,0,4.8,5.2
 401896805,2026-12-06T16:00Z,OFI Crete,Iraklis,2,0,Crete,Greece,1585.0,0.4,16.6,-3.0
 401896714,2026-12-06T17:30Z,PAOK,Volos NFC,2,0,Thessaloniki,Greece,-9999.0,0,13.3,2.2
+401896715,2026-12-07T17:00Z,Panetolikos,Atromitos,2,1,Agrinio,Greece,66.0,0,7.4,3.9

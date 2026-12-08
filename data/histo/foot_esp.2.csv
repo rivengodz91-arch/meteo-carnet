@@ -1585,3 +1585,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401882292,2026-12-06T17:30Z,Ceuta,Albacete,0,0,Ceuta,Spain,22.0,0.2,11.2,15.3
 401882290,2026-12-06T17:30Z,Sporting Gijón,Granada,0,0,Gijón,Spain,22.0,0,14.5,11.2
 401883097,2026-12-06T20:00Z,Girona,Real Valladolid,2,0,Girona,Spain,81.0,0,7.1,7.4
+401882293,2026-12-07T15:15Z,Burgos,Cádiz,4,3,Burgos,Spain,863.0,0,6.3,11.9
+401883098,2026-12-07T17:30Z,Córdoba,Las Palmas,4,1,Córdoba,Spain,117.0,0,10.3,14.5
