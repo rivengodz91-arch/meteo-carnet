@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T05:37+00:00",
+ "maj": "2026-12-09T06:20+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
@@ -7,17 +7,24 @@
     "nouveaux": [
      {
       "reseau": "Fitness Park",
-      "titre": "Fitness Park ouvre son 7ème club à Marseille dans le quartier de la Timone - Petites Affiches",
+      "titre": "Fitness Park ouvre son 7ème club dans le quartier de la Timone à Marseille - Petites Affiches",
       "source": "Petites Affiches",
       "publie": "Mon, 07 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHdteG5pZTNfcmFsQ2tIOWU1SUctZFdOTkdaMU5jdTk0RE1Ndk12cWp2Y0FkeVBMd0NnVkV6ZVh0NV8tMDc5c0dOeHQ1NjRFaUc4ZHdERkluRFB4dmJ2RWNNczBZdVlpeGhZYVZnMnF4TlBIRHJRSk5BcnJHaThqd0lSTjhiajdhTmlfV28yNnJlWXdpVlhmV3czdkpfTWNjVmNMVA?oc=5"
+      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFJxWkQtdjl0NmtfeU9NYXhtZHFzNUdVcU1Ec05wUGN1dEhoZXhDaE1hRFU1SDJraDloakVxR1ZISXlKZDE1UHcwSFNjT3ZDNTQ4TTFfRWNrRVU0cXd0RmpSRTVBSDR4NjluX1VCOWs3ckh2R3JCMVd4aXE4aThCZXgwZS1hb3JPYlhuS0ZGSTNTSUUxSVpKTWR3cmkzOVZfaTZOZjF0VV81eFQ0NnpSc0QxbVFiTXQ4YnpSNndXM1hLM3B5QlhUeQ?oc=5"
+     },
+     {
+      "reseau": "L'Orange Bleue",
+      "titre": "Château-Gontier. Jennifer Cordier ouvre un institut de massage au sein de la salle de sport L'Orange bleue - hautanjou.fr",
+      "source": "hautanjou.fr",
+      "publie": "Tue, 08 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd1RzNl9udlhtM2N3UUhERG9BOWFRcmtZM3BHM2x4Uk9BUUUxeVB6YlZtdDYtclFmemFvQzh0eUdoZEZtRVk0dnBDVmpmZ1lPbkFka0U1NmtvdEFOb09kelppYjNWbXZ3TlFTSWVTYTltT3BKR1JMc0dJdTlOTThjaE1CenJ3WEFlTVpKS2ZSemdybE1BVXhYQTFHaXp2YUpvcVZVUU5xWFhLNHVURlpXLUhSUmNVa1ZnaW1uV3Y1YWFEdEJ3MDljSXR5S1J2OElqQkg3TE1WX3lCaFVWMmNj?oc=5"
      },
      {
       "reseau": "Boulangerie Ange",
-      "titre": "Les Boulangeries Ange ouvrent une nouvelle enseigne à Toulouse - Radio France",
-      "source": "Radio France",
+      "titre": "Les Boulangeries Ange ouvrent une nouvelle enseigne à Toulouse - ici.fr",
+      "source": "ici.fr",
       "publie": "Mon, 07 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS0ptSTc2OVhNcnFIWVdicmhKdEc3eFNwVXh3M29HbVloSElkeFR0ZGxDR2pXSERDRnVmYUpvU01EeFpXSUJBZktoOXVlLTA1cy1yaVp5U3hGa2prYUNEOU5UdEpjbFJidnVCQ0FNMUt0TG01QnE4XzV0RFppSDZVLWZnMW1ZMVlMaHphT2ZvS1dQZTB6R0dtV3poUGc3WDJaVDhVTEVTMXlLUjBaaTVJMXhUcWZuVVZrMkFOYVY4VVZ5WFgxNjI1VEJFa3RmWmtmQ0E?oc=5"
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVhrTDZsTTZjTkVrNElTMklITUF2TmxIUXRlSEZHem9NWHNOQU5TTlJlRnBEUnhIemdRVGdjV2h3aXlrXzkzc3RqV05sWkVha2tuRE1OM2hFWjMwR05xS1FyQTZDR2lxcDg3SkN6bWVsc0h1ZTgweVdtWi10UVBmOE9sT0gzU3pmRno1ZnRuejNDa3BWYkdTVmREeUJDM082YkFsUU5mS3BtYVo2VDJLQmlfNDE0cndPWTVsWUNIVHZ1ckE?oc=5"
      }
     ],
     "requetes_ko": []
@@ -26,15 +33,7 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "Presse",
-      "date": "2026-12-08",
-      "fournisseur": "",
-      "quoi": "Woolworths suspend ses services en ligne après un nouvel incident cybernétique - Investing.com France",
-      "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGhuaWZvTEpLamJIMmxycUZWWDAxOFBLQnRyeHlRMjhNX01pUHE3YkdBbTFsSnlRSVBBTDU1dXdFSEUwNHNfSW9LcWhUT2RhZ1l3TVQycGhVZ2JreHF6N29sX1NLRUxIQmE5b21hUk5YcGt3aUpUbHB2cG1wN21vdHhKTXRmNlgxZ2VCV3Jsa25icmJuTGdjajhOdXF2ZWgzaFZkZmxncGp0WThNa1ZxUTU5UXpKMHJVY3JpQXlGSXBneVJ6VmZjNU1fWXB2dk0?oc=5"
-     }
-    ],
+    "alertes": [],
     "fournisseurs_suivis": 1476
    }
   },
@@ -42,12 +41,12 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-08",
-    "moy_7j": 303.7,
-    "moy_30j": 225.4,
-    "moy_365j": 103.1,
+    "dernier_jour": "2026-12-09",
+    "moy_7j": 297.8,
+    "moy_30j": 224.4,
+    "moy_365j": 103.5,
     "seuil_bas_20pct": 44.0,
-    "rang_7j_sur_an_pct": 99,
+    "rang_7j_sur_an_pct": 98,
     "alerte": null
    }
   }
