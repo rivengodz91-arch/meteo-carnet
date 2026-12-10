@@ -1324,3 +1324,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401899502,2026-12-08T14:00Z,Vicenza,Mantova,1,4,Vicenza,Italy,39.0,0,2.4,4.1
 401899508,2026-12-08T16:15Z,Ascoli,Juve Stabia,3,3,Ascoli Piceno,Italy,154.0,0,1.4,6.7
 401899500,2026-12-08T18:30Z,Sampdoria,Modena,1,0,Genova,Italy,3.0,0,2.8,1.8
+401899503,2026-12-09T18:00Z,Hellas Verona,US Avellino,1,0,Verona,Italy,59.0,0,0.4,3.0
+401899509,2026-12-09T19:00Z,Arezzo,Cesena,2,1,Arezzo,Italy,296.0,0,1.6,5.2
+401899505,2026-12-09T19:00Z,Catanzaro,Virtus Entella,3,1,Catanzaro,Italy,320.0,0,13.2,10.1
+401899504,2026-12-09T19:00Z,Empoli,Sudtirol,0,2,Empoli,Italy,28.0,0,4.0,6.5
+401899501,2026-12-09T19:00Z,Palermo,Cremonese,2,2,Palermo,Italy,14.0,0,9.0,11.6

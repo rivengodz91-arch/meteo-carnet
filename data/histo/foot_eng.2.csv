@@ -1905,3 +1905,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401880105,2026-12-08T19:45Z,Wrexham,Charlton Athletic,2,0,Wrexham,Wales,87.0,0,17.7,10.0
 401880112,2026-12-08T20:00Z,Birmingham City,Watford,3,3,Birmingham,England,149.0,0,13.0,9.3
 401880106,2026-12-08T20:00Z,West Ham United,Middlesbrough,0,2,London,England,25.0,0.1,10.3,8.3
+401880104,2026-12-09T19:45Z,Derby County,Bristol City,3,0,Derby,England,55.0,0,20.6,10.7
+401880103,2026-12-09T19:45Z,Lincoln City,Stoke City,2,0,Lincoln,England,367.0,0,14.7,6.9
+401880102,2026-12-09T19:45Z,Preston North End,Portsmouth,0,1,Preston,England,34.0,0,16.7,10.7
+401880101,2026-12-09T20:00Z,Southampton,Burnley,1,1,Southampton,England,19.0,0,13.9,11.3
