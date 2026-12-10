@@ -1,32 +1,10 @@
 {
- "maj": "2026-12-09T06:20+00:00",
+ "maj": "2026-12-10T06:28+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "Fitness Park",
-      "titre": "Fitness Park ouvre son 7ème club dans le quartier de la Timone à Marseille - Petites Affiches",
-      "source": "Petites Affiches",
-      "publie": "Mon, 07 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFJxWkQtdjl0NmtfeU9NYXhtZHFzNUdVcU1Ec05wUGN1dEhoZXhDaE1hRFU1SDJraDloakVxR1ZISXlKZDE1UHcwSFNjT3ZDNTQ4TTFfRWNrRVU0cXd0RmpSRTVBSDR4NjluX1VCOWs3ckh2R3JCMVd4aXE4aThCZXgwZS1hb3JPYlhuS0ZGSTNTSUUxSVpKTWR3cmkzOVZfaTZOZjF0VV81eFQ0NnpSc0QxbVFiTXQ4YnpSNndXM1hLM3B5QlhUeQ?oc=5"
-     },
-     {
-      "reseau": "L'Orange Bleue",
-      "titre": "Château-Gontier. Jennifer Cordier ouvre un institut de massage au sein de la salle de sport L'Orange bleue - hautanjou.fr",
-      "source": "hautanjou.fr",
-      "publie": "Tue, 08 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd1RzNl9udlhtM2N3UUhERG9BOWFRcmtZM3BHM2x4Uk9BUUUxeVB6YlZtdDYtclFmemFvQzh0eUdoZEZtRVk0dnBDVmpmZ1lPbkFka0U1NmtvdEFOb09kelppYjNWbXZ3TlFTSWVTYTltT3BKR1JMc0dJdTlOTThjaE1CenJ3WEFlTVpKS2ZSemdybE1BVXhYQTFHaXp2YUpvcVZVUU5xWFhLNHVURlpXLUhSUmNVa1ZnaW1uV3Y1YWFEdEJ3MDljSXR5S1J2OElqQkg3TE1WX3lCaFVWMmNj?oc=5"
-     },
-     {
-      "reseau": "Boulangerie Ange",
-      "titre": "Les Boulangeries Ange ouvrent une nouvelle enseigne à Toulouse - ici.fr",
-      "source": "ici.fr",
-      "publie": "Mon, 07 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVhrTDZsTTZjTkVrNElTMklITUF2TmxIUXRlSEZHem9NWHNOQU5TTlJlRnBEUnhIemdRVGdjV2h3aXlrXzkzc3RqV05sWkVha2tuRE1OM2hFWjMwR05xS1FyQTZDR2lxcDg3SkN6bWVsc0h1ZTgweVdtWi10UVBmOE9sT0gzU3pmRno1ZnRuejNDa3BWYkdTVmREeUJDM082YkFsUU5mS3BtYVo2VDJLQmlfNDE0cndPWTVsWUNIVHZ1ckE?oc=5"
-     }
-    ],
+    "nouveaux": [],
     "requetes_ko": []
    }
   },
@@ -41,11 +19,11 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-09",
-    "moy_7j": 297.8,
-    "moy_30j": 224.4,
-    "moy_365j": 103.5,
-    "seuil_bas_20pct": 44.0,
+    "dernier_jour": "2026-12-10",
+    "moy_7j": 271.0,
+    "moy_30j": 219.4,
+    "moy_365j": 104.0,
+    "seuil_bas_20pct": 44.6,
     "rang_7j_sur_an_pct": 98,
     "alerte": null
    }
