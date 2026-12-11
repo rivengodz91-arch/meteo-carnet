@@ -556,9 +556,28 @@
      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVhrTDZsTTZjTkVrNElTMklITUF2TmxIUXRlSEZHem9NWHNOQU5TTlJlRnBEUnhIemdRVGdjV2h3aXlrXzkzc3RqV05sWkVha2tuRE1OM2hFWjMwR05xS1FyQTZDR2lxcDg3SkN6bWVsc0h1ZTgweVdtWi10UVBmOE9sT0gzU3pmRno1ZnRuejNDa3BWYkdTVmREeUJDM082YkFsUU5mS3BtYVo2VDJLQmlfNDE0cndPWTVsWUNIVHZ1ckE?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "presse": [
+    {
+     "reseau": "Fitness Park",
+     "titre": "Lyon. Inauguration du Fitness Park Lyon Terreaux - Lyon people",
+     "source": "Lyon people",
+     "publie": "Fri, 11 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSWlFSHpyc3BYTzlSamx6dzVHWVRQR2NjM3puX25BdEJ6aVJRN3AtbGZyQUNubk9sMmppNWhPdnB5MTNiNzNGQVpGeWt1TWJ4cHYzd1NQdjcxN0ZaZjVSU016ZmgzZkNOY2NCWU94eEtvcXpxVVhsY1FRV2ZlbGFTRzdUT3FrbVNJMUQxVFFBd2pka19lR01jaW9MUi1YU3QtYmc?oc=5"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "titre": "Une nouvelle boulangerie Ange ouvre à Trélissac et crée 25 emplois - ici.fr",
+     "source": "ici.fr",
+     "publie": "Thu, 10 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnJUUGp2cGtmNzFINzNUMTE3SmhPUlFfQVpVNzc4eVBwajRwSE15djE2Z3dwbFZIdEtfRGpQaTJZNF9JWDdoaE5vaWNIQU44dEhEN1Y1ajhZZ1BPYUVxYTdVSlhlTUVDVXFhcHBOalVNaXhTTHphbHFnODdveV9rMEtYdjZJLUpLU2kzZkpxU0FHRXJGazJSVjVxTUZhWTVWcnZkMF81S1owdGlpMlpYb1N3WVFNbEtuY1N2U0Z0M3lGTzRhMkE?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-12-10T06:28+00:00",
+ "maj": "2026-12-11T06:18+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
