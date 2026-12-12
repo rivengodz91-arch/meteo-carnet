@@ -1117,3 +1117,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401876678,2026-12-05T13:00Z,Dunkerque,Red Star FC 93,3,2,Dunkerque,France,-3.0,0,5.4,7.4
 401876674,2026-12-05T19:45Z,Saint-Étienne,AS Nancy Lorraine,0,0,Saint-Etienne,France,529.0,0,3.4,2.8
 401876675,2026-12-07T19:45Z,Rodez Aveyron,Stade de Reims,0,1,Rodez,France,627.0,0,2.0,0.5
+401876669,2026-12-11T19:00Z,AS Nancy Lorraine,Clermont Foot,1,1,Nancy,France,212.0,0,10.6,2.9
+401876673,2026-12-11T19:00Z,Boulogne,Rodez Aveyron,3,2,Boulogne,France,74.0,0,7.7,8.6
+401876672,2026-12-11T19:00Z,Guingamp,Dijon FCO,0,1,Guingamp,France,73.0,0,10.1,8.2
+401876668,2026-12-11T19:00Z,Nantes,Annecy,2,2,Nantes,France,19.0,0,9.5,9.1
+401876671,2026-12-11T19:00Z,Stade Laval,Dunkerque,2,4,Laval,France,54.0,0,9.2,8.7

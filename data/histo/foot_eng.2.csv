@@ -1909,3 +1909,4 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401880103,2026-12-09T19:45Z,Lincoln City,Stoke City,2,0,Lincoln,England,367.0,0,14.7,6.9
 401880102,2026-12-09T19:45Z,Preston North End,Portsmouth,0,1,Preston,England,34.0,0,16.7,10.7
 401880101,2026-12-09T20:00Z,Southampton,Burnley,1,1,Southampton,England,19.0,0,13.9,11.3
+401880099,2026-12-11T20:00Z,Bolton Wanderers,Wrexham,1,0,Bolton,England,105.0,0,2.9,-1.2

@@ -856,3 +856,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885037,2026-12-06T12:30Z,St. Pauli,1. FC Heidenheim 1846,2,1,Hamburg Norderstedt,Germany,,,,
 401885035,2026-12-06T12:30Z,SV Darmstadt 98,TSV Eintracht Braunschweig,1,0,Darmstadt,Germany,148.0,0,4.7,0.8
 401885038,2026-12-06T12:30Z,VfL Wolfsburg,1. FC Magdeburg,0,3,Wolfsburg,Germany,65.0,0,7.0,-2.5
+401885024,2026-12-11T17:30Z,1. FC Magdeburg,1. FC Nürnberg,1,1,Magdeburg,Germany,47.0,0,19.7,2.6
+401885025,2026-12-11T17:30Z,Arminia Bielefeld,Kaiserslautern,2,2,Bielefeld,Germany,111.0,0.5,16.9,1.9
