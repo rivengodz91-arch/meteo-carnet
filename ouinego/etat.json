@@ -1,23 +1,23 @@
 {
- "maj": "2026-12-11T06:18+00:00",
+ "maj": "2026-12-12T06:09+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
     "nouveaux": [
      {
-      "reseau": "Fitness Park",
-      "titre": "Lyon. Inauguration du Fitness Park Lyon Terreaux - Lyon people",
-      "source": "Lyon people",
-      "publie": "Fri, 11 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSWlFSHpyc3BYTzlSamx6dzVHWVRQR2NjM3puX25BdEJ6aVJRN3AtbGZyQUNubk9sMmppNWhPdnB5MTNiNzNGQVpGeWt1TWJ4cHYzd1NQdjcxN0ZaZjVSU016ZmgzZkNOY2NCWU94eEtvcXpxVVhsY1FRV2ZlbGFTRzdUT3FrbVNJMUQxVFFBd2pka19lR01jaW9MUi1YU3QtYmc?oc=5"
+      "reseau": "Domino's",
+      "titre": "« J’ai fait mes preuves » : un ancien salarié de Domino’s Pizza réalise son rêve et ouvre un commerce à Dieppe - Actu.fr",
+      "source": "Actu.fr",
+      "publie": "Sat, 12 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNTBEWk1xNmhHRDVIbDF6SExHTVZtYlE0WHRBc05oY2F0LTNQMWJDWFdWbkNrd2tTRjVoV09JRWpPMl9EYUN5cHUxbGFmSDZCbDlyYjJPOU5GTVFVbENaZmtrVXBudU9FR2drWWNXZFFGamVPcE1CbjdleVRkTzA0ZEFyRS1TY3BVZHptRzA3LWRsVmVvc2d0NTNRcnYteGFUZFQzT1FWdGJ5YWwyYzJoS3JhR3REMGRUbktaVVB5bWRwRTZ1QzRFRFAwVEZtX3d4SlZsN0RqWUxNdURtSXg0T0ZjQ2w0a0xoamdz?oc=5"
      },
      {
-      "reseau": "Boulangerie Ange",
-      "titre": "Une nouvelle boulangerie Ange ouvre à Trélissac et crée 25 emplois - ici.fr",
-      "source": "ici.fr",
-      "publie": "Thu, 10 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnJUUGp2cGtmNzFINzNUMTE3SmhPUlFfQVpVNzc4eVBwajRwSE15djE2Z3dwbFZIdEtfRGpQaTJZNF9JWDdoaE5vaWNIQU44dEhEN1Y1ajhZZ1BPYUVxYTdVSlhlTUVDVXFhcHBOalVNaXhTTHphbHFnODdveV9rMEtYdjZJLUpLU2kzZkpxU0FHRXJGazJSVjVxTUZhWTVWcnZkMF81S1owdGlpMlpYb1N3WVFNbEtuY1N2U0Z0M3lGTzRhMkE?oc=5"
+      "reseau": "L'Orange Bleue",
+      "titre": "En Mayenne. Une nouvelle salle de sport l'Orange Bleue va ouvrir en janvier - lecourrierdelamayenne.fr",
+      "source": "lecourrierdelamayenne.fr",
+      "publie": "Fri, 11 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdjNtUDNNNXJJYmhEcTFvTXhrUFI1Rmd6LVRuVEpadktrQTdQbGRvSVZxOUwxaFAyQ3pLYjRWcGZDNHZPWDU3dHB5YlNLNDVCSkRNQmR5c2RFeWF2eXcyU0xnYU44ZHB2c0dXSkMxakF1NGJrRjRKd0NHMGNsMndVdGtOcnRKMHFtSG9nY1FGN0h5c3VyWHRuNVBFYk5RQ1E3dEV5bEYwcFY3czdZSHpjdlE3cXNVVTg0ZU9kby1NejJJWVdPQnc?oc=5"
      }
     ],
     "requetes_ko": []
@@ -26,7 +26,15 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
+    "alertes": [
+     {
+      "source": "Presse",
+      "date": "2026-12-12",
+      "fournisseur": "",
+      "quoi": "Depuis la liquidation de Brandt le 11 décembre 2025, plus aucun grand fabricant de fours ou de plaques de cuisson en France - JeChange",
+      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMzAxQUxUM05nNFlUNDFwYWk1c0loVG9LZndxYndhdE55TjF2YkpBSG9MNE1XNXpONWxWS0Jiako5Mk1OcnFuWWdVbGl3YnRRcXpXNW9LTHN0YldDa2ZGU295LUhtQmtVY003emZtMGFUVEVJS2lFWFQ1dmV2cERCc3E2UDBDR3NRSVJNQkM2M082SmJ4eUhrM2xzZkhEYVlPMUdtd2ZNT1N3ZjBueXByLXpLTGh6aXdQUHlzSG13bW4?oc=5"
+     }
+    ],
     "fournisseurs_suivis": 1476
    }
   },
@@ -34,12 +42,12 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-11",
-    "moy_7j": 240.7,
-    "moy_30j": 215.3,
-    "moy_365j": 104.3,
+    "dernier_jour": "2026-12-12",
+    "moy_7j": 230.5,
+    "moy_30j": 213.3,
+    "moy_365j": 104.6,
     "seuil_bas_20pct": 44.6,
-    "rang_7j_sur_an_pct": 93,
+    "rang_7j_sur_an_pct": 92,
     "alerte": null
    }
   }
