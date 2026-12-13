@@ -608,3 +608,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878316,2026-12-05T15:00Z,Motherwell,Kilmarnock,0,1,Motherwell,Scotland,87.0,0,20.1,19.8
 401878315,2026-12-05T17:30Z,St Mirren,Heart of Midlothian,0,5,Paisley,Scotland,50.0,0,8.0,6.1
 401878317,2026-12-07T20:00Z,Hibernian,Rangers,1,2,Edinburgh,Scotland,66.0,0,15.9,9.4
+401878313,2026-12-12T15:00Z,Dundee United,St Mirren,0,2,Dundee,Scotland,77.0,0,5.2,3.0
+401878312,2026-12-12T15:00Z,Falkirk,Aberdeen,0,0,Falkirk,Scotland,25.0,0.6,19.1,6.6
+401878310,2026-12-12T15:00Z,Kilmarnock,Dundee,3,1,Kilmarnock,Scotland,39.0,2.2,21.7,10.1

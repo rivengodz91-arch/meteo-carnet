@@ -1122,3 +1122,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401876672,2026-12-11T19:00Z,Guingamp,Dijon FCO,0,1,Guingamp,France,73.0,0,10.1,8.2
 401876668,2026-12-11T19:00Z,Nantes,Annecy,2,2,Nantes,France,19.0,0,9.5,9.1
 401876671,2026-12-11T19:00Z,Stade Laval,Dunkerque,2,4,Laval,France,54.0,0,9.2,8.7
+401876667,2026-12-12T13:00Z,Pau,Saint-Étienne,3,3,Pau,France,219.0,0,5.2,12.4
+401876666,2026-12-12T13:00Z,Red Star FC 93,Grenoble,1,0,"Saint-Ouen, Paris",France,35.0,0,7.0,7.4
+401876670,2026-12-12T19:00Z,Metz,Stade de Reims,1,2,Metz,France,182.0,0,12.9,1.9

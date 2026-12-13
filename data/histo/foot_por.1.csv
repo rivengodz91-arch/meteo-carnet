@@ -1034,3 +1034,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885380,2026-12-06T20:30Z,FC Famalicao,Académico de Viseu,3,1,Vila Nova de Famalicão,Portugal,96.0,0,8.4,8.1
 401885384,2026-12-07T20:15Z,Alverca,Moreirense,4,2,Alverca do Ribatejo,Portugal,18.0,0,11.5,12.6
 401885375,2026-12-11T20:15Z,Académico de Viseu,Arouca,1,1,Viseu,Portugal,469.0,0,9.4,5.7
+401885373,2026-12-12T15:30Z,Estoril,Santa Clara,2,0,Estoril,Portugal,24.0,0,3.0,15.0
+401885371,2026-12-12T18:00Z,Maritimo,Rio Ave,1,2,Funchal,Portugal,280.0,0.1,4.6,14.0
+401885372,2026-12-12T20:30Z,Gil Vicente,Sporting CP,0,4,Barcelos,Portugal,36.0,0,3.9,7.7

@@ -1060,3 +1060,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401875524,2026-12-06T11:15Z,Heerenveen,SC Cambuur,2,1,Heerenveen,Netherlands,,0,8.1,7.1
 401875528,2026-12-06T13:30Z,Ajax Amsterdam,FC Utrecht,4,0,Amsterdam,Netherlands,13.0,0,1.1,7.2
 401875525,2026-12-06T13:30Z,Go Ahead Eagles,FC Twente,3,2,Deventer,Netherlands,12.0,0,3.2,6.0
+401875516,2026-12-12T15:30Z,FC Utrecht,Fortuna Sittard,1,0,Utrecht,Netherlands,13.0,0,12.1,5.0
+401875513,2026-12-12T17:45Z,Heerenveen,Go Ahead Eagles,3,0,Heerenveen,Netherlands,,0,14.0,5.4
+401875515,2026-12-12T20:00Z,PEC Zwolle,Excelsior,0,2,Zwolle,Netherlands,9.0,0,15.0,3.8

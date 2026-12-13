@@ -1292,3 +1292,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401882778,2026-12-07T20:00Z,Sevilla,Málaga,6,1,Sevilla,Spain,16.0,0,8.5,13.7
 401882849,2026-12-09T19:00Z,Rayo Vallecano,Athletic Club,0,5,Madrid,Spain,665.0,0,1.3,6.6
 401882773,2026-12-11T20:00Z,Elche,Sevilla,0,0,Elche,Spain,96.0,0,16.9,14.2
+401882771,2026-12-12T13:00Z,Levante,Alavés,3,3,Manises,Spain,55.0,0,3.5,17.4
+401882767,2026-12-12T15:15Z,Villarreal,Rayo Vallecano,2,0,Villarreal,Spain,42.0,0,5.1,12.0
+401882770,2026-12-12T17:30Z,Málaga,Barcelona,0,6,Malaga,Spain,22.0,0,10.2,15.3
+401882775,2026-12-12T20:00Z,Real Betis,Racing Santander,1,1,Sevilla,Spain,16.0,0,2.4,10.8

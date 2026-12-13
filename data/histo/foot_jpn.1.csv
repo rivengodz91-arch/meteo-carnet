@@ -1266,3 +1266,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401877511,2026-12-06T06:00Z,Gamba Osaka,Yokohama F. Marinos,0,0,Osaka,Japan,4.0,0.7,8.7,20.5
 401877521,2026-12-06T07:00Z,Kashiwa Reysol,Avispa Fukuoka,1,0,Kashiwa,Japan,24.0,0,8.9,14.8
 401877512,2026-12-06T07:00Z,Machida Zelvia,Fagiano Okayama,1,1,Tokyo,Japan,44.0,0,12.4,14.8
+401877495,2026-12-12T05:00Z,Cerezo Osaka,Machida Zelvia,1,2,Osaka,Japan,4.0,0,5.7,16.0
+401877519,2026-12-12T05:00Z,Shimizu S-Pulse,Vissel Kobe,3,2,Shimzu,Japan,,,,
+401877496,2026-12-12T07:00Z,Gamba Osaka,Tokyo Verdy 1969,1,0,Osaka,Japan,4.0,0,4.5,15.2

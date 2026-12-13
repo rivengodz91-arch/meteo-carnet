@@ -1034,3 +1034,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401876380,2026-12-06T16:15Z,Stade Rennais,Brest,4,3,Rennes,France,39.0,0,5.9,5.8
 401876383,2026-12-06T19:45Z,Marseille,Nice,1,0,Marseille,France,28.0,0,5.6,8.7
 401876375,2026-12-11T19:45Z,AJ Auxerre,Toulouse,1,1,Auxerre,France,120.0,0.1,9.6,6.1
+401876370,2026-12-12T16:15Z,Paris Saint-Germain,Paris FC,2,0,Paris,France,42.0,0,10.1,6.7
+401876376,2026-12-12T19:45Z,Angers,Strasbourg,1,0,Angers,France,42.0,0.1,9.2,10.7
+401876374,2026-12-12T19:45Z,Brest,Troyes,0,1,Brest,France,49.0,0,13.0,11.7
+401876373,2026-12-12T19:45Z,Le Havre AC,Le Mans,2,0,Le Havre,France,5.0,0.1,19.4,11.0
+401876371,2026-12-12T19:45Z,Nice,Lens,1,2,Nice,France,25.0,0,6.0,7.5

@@ -858,3 +858,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885038,2026-12-06T12:30Z,VfL Wolfsburg,1. FC Magdeburg,0,3,Wolfsburg,Germany,65.0,0,7.0,-2.5
 401885024,2026-12-11T17:30Z,1. FC Magdeburg,1. FC Nürnberg,1,1,Magdeburg,Germany,47.0,0,19.7,2.6
 401885025,2026-12-11T17:30Z,Arminia Bielefeld,Kaiserslautern,2,2,Bielefeld,Germany,111.0,0.5,16.9,1.9
+401885029,2026-12-12T12:00Z,Hertha Berlin,SV Darmstadt 98,1,1,Berlin,Germany,74.0,0.4,11.7,1.7
+401885026,2026-12-12T12:00Z,Holstein Kiel,Hannover 96,4,0,Kiel,Germany,7.0,0,14.5,3.0
+401885023,2026-12-12T12:00Z,TSV Eintracht Braunschweig,Karlsruher SC,4,2,Braunschweig,Germany,72.0,0.5,20.9,4.8
+401885027,2026-12-12T19:30Z,Dynamo Dresden,Energie Cottbus,3,0,Dresden,Germany,116.0,0.4,26.5,3.5

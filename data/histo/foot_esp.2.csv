@@ -1591,3 +1591,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401883122,2026-12-09T20:00Z,FC Andorra,Mallorca,1,0,Encamp,Andorra,1257.0,0,11.6,0.8
 401883142,2026-12-09T20:00Z,Granada,Tenerife,0,2,Granada,Spain,689.0,0,4.9,7.4
 401883094,2026-12-11T19:30Z,Almería,Albacete,3,3,Almería,Spain,21.0,0,4.9,12.3
+401883089,2026-12-12T13:00Z,Leganés,Ceuta,3,3,"Leganés, Madrid",Spain,672.0,0,2.2,12.1
+401883093,2026-12-12T15:15Z,Cádiz,CD Sabadell,2,2,La Línea de la Concepción,Spain,4.0,0,16.9,17.5
+401882288,2026-12-12T17:30Z,Real Oviedo,Real Sociedad II,2,1,Oviedo,Spain,237.0,0,3.6,10.7
+401883301,2026-12-12T20:00Z,Las Palmas,RC Celta Fortuna,1,1,Las Palmas de Gran Canaria,Spain,122.0,0,5.5,19.1
