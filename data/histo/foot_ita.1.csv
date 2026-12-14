@@ -1282,3 +1282,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401874820,2026-12-12T14:00Z,Cagliari,Venezia,0,0,Cagliari,Italy,6.0,0,3.7,16.9
 401874982,2026-12-12T17:00Z,Lecce,Sassuolo,0,1,Lecce,Italy,49.0,0,22.4,10.7
 401874821,2026-12-12T19:45Z,Como,Bologna,2,1,Como,Italy,201.0,0,6.7,5.1
+401875007,2026-12-13T11:30Z,Lazio,AS Roma,2,1,Roma,Italy,576.0,0,25.6,1.0
+401874766,2026-12-13T14:00Z,Internazionale,Torino,3,3,Milano,Italy,635.0,0,10.1,8.2
+401874761,2026-12-13T17:00Z,Parma,Fiorentina,1,0,Parma,Italy,57.0,0,6.8,1.7
+401875028,2026-12-13T19:45Z,Napoli,AC Milan,1,1,Napoli,Italy,58.0,0,6.8,8.3

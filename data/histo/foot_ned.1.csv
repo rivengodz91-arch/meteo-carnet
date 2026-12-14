@@ -1063,3 +1063,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401875516,2026-12-12T15:30Z,FC Utrecht,Fortuna Sittard,1,0,Utrecht,Netherlands,13.0,0,12.1,5.0
 401875513,2026-12-12T17:45Z,Heerenveen,Go Ahead Eagles,3,0,Heerenveen,Netherlands,,0,14.0,5.4
 401875515,2026-12-12T20:00Z,PEC Zwolle,Excelsior,0,2,Zwolle,Netherlands,9.0,0,15.0,3.8
+401875514,2026-12-13T11:15Z,PSV Eindhoven,Telstar,4,1,Eindhoven,Netherlands,22.0,0,14.8,9.1
+401875518,2026-12-13T13:30Z,FC Groningen,Feyenoord Rotterdam,6,5,Groningen,Netherlands,16.0,0.6,27.1,8.6
+401875512,2026-12-13T13:30Z,Willem II,ADO Den Haag,0,0,Tilburg,Netherlands,16.0,0,18.7,9.4
+401875519,2026-12-13T15:45Z,AZ Alkmaar,NEC Nijmegen,0,1,Alkmaar,Netherlands,5.0,0,26.7,9.1
+401875520,2026-12-13T19:00Z,Ajax Amsterdam,SC Cambuur,2,1,Amsterdam,Netherlands,13.0,0,10.9,8.0

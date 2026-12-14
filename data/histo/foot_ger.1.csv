@@ -1031,3 +1031,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401884701,2026-12-12T14:30Z,SC Paderborn 07,SV Elversberg,1,4,Paderborn,Germany,118.0,0.4,18.6,4.4
 401884708,2026-12-12T14:30Z,VfB Stuttgart,1. FC Union Berlin,2,1,Stuttgart,Germany,252.0,0,14.7,4.6
 401884705,2026-12-12T17:30Z,Borussia Mönchengladbach,Eintracht Frankfurt,2,2,Mönchengladbach,Germany,57.0,0,13.0,3.3
+401884706,2026-12-13T14:30Z,Mainz,SC Freiburg,1,4,Mainz,Germany,125.0,0,14.0,9.0
+401884707,2026-12-13T16:30Z,TSG Hoffenheim,Bayern Munich,3,1,Sinsheim,Germany,162.0,0.2,20.1,5.9
+401884702,2026-12-13T18:30Z,Werder Bremen,Bayer Leverkusen,0,3,Bremen,Germany,17.0,0.9,18.7,7.6

@@ -983,3 +983,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401921357,2026-12-11T20:30Z,Mushuc Runa,Deportivo Cuenca,1,1,Ambato,Ecuador,2597.0,0.8,6.6,17.0
 401921356,2026-12-12T21:30Z,Delfín,Técnico Universitario,1,0,Manta,Ecuador,3.0,0.6,12.8,28.2
 401921331,2026-12-12T21:30Z,Orense,Manta F.C.,4,0,Machala,Ecuador,16.0,1.8,8.1,28.3
+401921311,2026-12-13T19:00Z,Independiente del Valle,Barcelona SC,1,1,Quito,Ecuador,2854.0,0,10.4,20.2
+401921313,2026-12-13T21:30Z,Macará,Aucas,0,3,Ambato,Ecuador,2597.0,0.4,10.3,17.6
+401921312,2026-12-13T21:30Z,Universidad Católica (Quito),Liga de Quito,1,2,Quito,Ecuador,2854.0,0,8.9,19.5
