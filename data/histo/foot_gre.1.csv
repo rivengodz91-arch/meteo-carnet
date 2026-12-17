@@ -807,3 +807,4 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401896713,2026-12-13T17:00Z,AEK Athens,Volos NFC,4,0,Athens,Greece,70.0,0,1.0,6.2
 401896709,2026-12-13T17:30Z,PAOK,Panathinaikos,1,2,Thessaloniki,Greece,-9999.0,0,4.4,4.0
 401896711,2026-12-14T17:00Z,Kifisia,OFI Crete,2,2,Athens,Greece,70.0,0,4.6,8.0
+401896749,2026-12-16T17:00Z,Atromitos,AEK Athens,0,3,Athens,Greece,70.0,0,2.1,7.3
