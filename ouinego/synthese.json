@@ -701,9 +701,21 @@
     }
    ],
    "prix": "Prix spot en forte baisse : moyenne 7 jours 176 €/MWh, soit 17 % sous la moyenne 30 jours (212 €/MWh)."
+  },
+  {
+   "date": "2026-12-17",
+   "presse": [
+    {
+     "reseau": "L'Orange Bleue",
+     "titre": "Évron. L’enseigne de fitness L’Orange Bleue va ouvrir le 4 janvier - maville.com",
+     "source": "maville.com",
+     "publie": "Thu, 17 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWZQMUJXLUlaNEEwQXpWRHh0T1p4YnNyTlZwcVMyVHMwQWR6bFktQ2ViTXBKM0I4NGt6cXBoRzVnVFpBMFhLd3ZaSFF6ZWhuc0tib05OR2tkdzI2VEJlVDZYWEpjZzltQjhLbWFwbjgxVkw1MnhQeHlIYXE3a2p5bDFrRzd6akZFNDZucUVNbU91TW93T3hkUWF0MzFrSjVQZGlqdVcweVUyUEw2SktLRVdRVVpwTFNqaXBPc1hTamM?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-12-16T15:38+00:00",
+ "maj": "2026-12-17T11:15+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",

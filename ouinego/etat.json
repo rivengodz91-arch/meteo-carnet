@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T15:38+00:00",
+ "maj": "2026-12-17T11:15+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
@@ -7,17 +7,10 @@
     "nouveaux": [
      {
       "reseau": "L'Orange Bleue",
-      "titre": "À Thiers, une nouvelle salle de sport L’Orange bleue ouvre ses portes avec une offre de cours collectifs et de musculation - La Montagne",
-      "source": "La Montagne",
-      "publie": "Wed, 16 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORUY5S2VocTUwaHdrTTFZQ2tXcU01Q2J6b0pOTldXWGJubnhncUF2MGNwQVllYVB6LU94SnpMbHBhVFRyU3NHYmkyaU8xcGdmSnRBRmZveVFNc3ctOXJ4SVladlhTUy1qekg1c3doUGpGNnYxeUF0S2F6NEgzaWFCNHJNeXRLUmRpaHdMU3lUZXdvMWFDWW1yazE4d2hKNlA0OXl3enR2UkRKeVZISy13aTVEd1pfdThhVUd4SGZzUUZOV0JMOEx5d2w1Vm50RkhfblZxNmhIc2J3dFVRdWdkWEc0VXIxUGNMUXVydkhYYlRqZGFFb04zNjhOUU9GVVFQdFRPTGRKTUR6Zw?oc=5"
-     },
-     {
-      "reseau": "Boulangerie Ange",
-      "titre": "Une nouvelle boulangerie Ange ouvre à Trélissac et crée 25 emplois - Radio France",
-      "source": "Radio France",
-      "publie": "Thu, 10 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWmZMNDFjX2JjVUs1SThHdGlnQV9DZ2ZRYkxxdHZxRllOaVZMVExWaGdvMnlCZC1temFUUnpTdlRYdkJLRklBNi1ZdXRpVjYyZ3JkVUs0OHhpZHVUdXJZcUVuWlpRV3N0bURpQUdVd1EwYXhuVVVGVXZrMWVfeS1adUdzZU9NaTFfR3d3NjZXaUtYcFloZmJoMndKZWhvN0loWjlYNnRXUjVBREZLUHhwYzJ5VmxTXzdkVHo2dWpUc0h0MEZzSXJPZ2FOZC1XWDZjLXZ3TQ?oc=5"
+      "titre": "Évron. L’enseigne de fitness L’Orange Bleue va ouvrir le 4 janvier - maville.com",
+      "source": "maville.com",
+      "publie": "Thu, 17 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWZQMUJXLUlaNEEwQXpWRHh0T1p4YnNyTlZwcVMyVHMwQWR6bFktQ2ViTXBKM0I4NGt6cXBoRzVnVFpBMFhLd3ZaSFF6ZWhuc0tib05OR2tkdzI2VEJlVDZYWEpjZzltQjhLbWFwbjgxVkw1MnhQeHlIYXE3a2p5bDFrRzd6akZFNDZucUVNbU91TW93T3hkUWF0MzFrSjVQZGlqdVcweVUyUEw2SktLRVdRVVpwTFNqaXBPc1hTamM?oc=5"
      }
     ],
     "requetes_ko": []
@@ -34,10 +27,10 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-16",
-    "moy_7j": 176.0,
-    "moy_30j": 212.2,
-    "moy_365j": 105.6,
+    "dernier_jour": "2026-12-17",
+    "moy_7j": 175.1,
+    "moy_30j": 211.9,
+    "moy_365j": 105.8,
     "seuil_bas_20pct": 44.6,
     "rang_7j_sur_an_pct": 85,
     "alerte_deja_envoyee_le": "2026-12-16",
