@@ -713,9 +713,32 @@
      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWZQMUJXLUlaNEEwQXpWRHh0T1p4YnNyTlZwcVMyVHMwQWR6bFktQ2ViTXBKM0I4NGt6cXBoRzVnVFpBMFhLd3ZaSFF6ZWhuc0tib05OR2tkdzI2VEJlVDZYWEpjZzltQjhLbWFwbjgxVkw1MnhQeHlIYXE3a2p5bDFrRzd6akZFNDZucUVNbU91TW93T3hkUWF0MzFrSjVQZGlqdVcweVUyUEw2SktLRVdRVVpwTFNqaXBPc1hTamM?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "presse": [
+    {
+     "reseau": "L'Orange Bleue",
+     "titre": "L’enseigne de fitness L’Orange Bleue va ouvrir une nouvelle salle en Mayenne, en janvier 2027 - Ouest-France",
+     "source": "Ouest-France",
+     "publie": "Thu, 17 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWnFPQkdFWHdkM2Rkbzd1djBsMGxBc1FvdXV2X0hndmxZb2d0TFRzdVlub2NSWUpqdEhZZVdFOGtfaFFIWTZUeUJZbXVKOExReG53R3ZoUVVZN0hISFpQNXExQ1R2c2Q0N25mZ2Y0OElWY3UzWXdpOWdDNVlNMzdHVTVldkY2dlAxcGMyRHpPTnFweGdGNS1DNmxuZUZodjEzUnNNel93ZVZPZ202V2dIUWZTekdEeFVhVGZwSEFZZWFrSE93X1p2dnZlUDVWdXRkd1NmaDZaN0ZiOWF5UXZFNWFhRDVFVFVxVU9vdURn?oc=5"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "BODACC",
+     "fournisseur_connu": false,
+     "date": "2026-12-18",
+     "fournisseur": "CABINET SOLUTIONS ENERGIES",
+     "siren": "953365418",
+     "quoi": "Jugement de conversion en liquidation judiciaire",
+     "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432720"
+    }
+   ]
   }
  ],
- "maj": "2026-12-17T11:15+00:00",
+ "maj": "2026-12-18T10:48+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",

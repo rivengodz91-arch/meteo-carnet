@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T11:15+00:00",
+ "maj": "2026-12-18T10:48+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
@@ -7,10 +7,10 @@
     "nouveaux": [
      {
       "reseau": "L'Orange Bleue",
-      "titre": "Évron. L’enseigne de fitness L’Orange Bleue va ouvrir le 4 janvier - maville.com",
-      "source": "maville.com",
+      "titre": "L’enseigne de fitness L’Orange Bleue va ouvrir une nouvelle salle en Mayenne, en janvier 2027 - Ouest-France",
+      "source": "Ouest-France",
       "publie": "Thu, 17 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWZQMUJXLUlaNEEwQXpWRHh0T1p4YnNyTlZwcVMyVHMwQWR6bFktQ2ViTXBKM0I4NGt6cXBoRzVnVFpBMFhLd3ZaSFF6ZWhuc0tib05OR2tkdzI2VEJlVDZYWEpjZzltQjhLbWFwbjgxVkw1MnhQeHlIYXE3a2p5bDFrRzd6akZFNDZucUVNbU91TW93T3hkUWF0MzFrSjVQZGlqdVcweVUyUEw2SktLRVdRVVpwTFNqaXBPc1hTamM?oc=5"
+      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWnFPQkdFWHdkM2Rkbzd1djBsMGxBc1FvdXV2X0hndmxZb2d0TFRzdVlub2NSWUpqdEhZZVdFOGtfaFFIWTZUeUJZbXVKOExReG53R3ZoUVVZN0hISFpQNXExQ1R2c2Q0N25mZ2Y0OElWY3UzWXdpOWdDNVlNMzdHVTVldkY2dlAxcGMyRHpPTnFweGdGNS1DNmxuZUZodjEzUnNNel93ZVZPZ202V2dIUWZTekdEeFVhVGZwSEFZZWFrSE93X1p2dnZlUDVWdXRkd1NmaDZaN0ZiOWF5UXZFNWFhRDVFVFVxVU9vdURn?oc=5"
      }
     ],
     "requetes_ko": []
@@ -19,20 +19,33 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
-    "fournisseurs_suivis": 1477
+    "alertes": [
+     {
+      "source": "BODACC",
+      "fournisseur_connu": false,
+      "date": "2026-12-18",
+      "fournisseur": "CABINET SOLUTIONS ENERGIES",
+      "siren": "953365418",
+      "quoi": "Jugement de conversion en liquidation judiciaire",
+      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432720"
+     }
+    ],
+    "fournisseurs_suivis": 1477,
+    "erreurs": [
+     "presse: HTTP Error 429: Too Many Requests"
+    ]
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-17",
-    "moy_7j": 175.1,
-    "moy_30j": 211.9,
-    "moy_365j": 105.8,
+    "dernier_jour": "2026-12-18",
+    "moy_7j": 172.1,
+    "moy_30j": 215.3,
+    "moy_365j": 106.1,
     "seuil_bas_20pct": 44.6,
-    "rang_7j_sur_an_pct": 85,
+    "rang_7j_sur_an_pct": 84,
     "alerte_deja_envoyee_le": "2026-12-16",
     "alerte": null
    }

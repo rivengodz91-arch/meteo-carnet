@@ -176,6 +176,16 @@
    "quoi": "société cessée (radiée du registre)",
    "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/994180586",
    "vu_le": "2026-12-14"
+  },
+  {
+   "source": "BODACC",
+   "fournisseur_connu": false,
+   "date": "2026-12-18",
+   "fournisseur": "CABINET SOLUTIONS ENERGIES",
+   "siren": "953365418",
+   "quoi": "Jugement de conversion en liquidation judiciaire",
+   "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432720",
+   "vu_le": "2026-12-18"
   }
  ]
 }
