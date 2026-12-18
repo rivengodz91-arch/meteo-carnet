@@ -536,3 +536,21 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401915793,2026-12-10T20:00Z,Heart of Midlothian,Borac Banja Luka,1,0,Edinburgh,Scotland,66.0,0,9.7,4.6
 401915628,2026-12-10T20:00Z,Mjällby AIF,Pafos,0,1,Helsingborg,Sweden,13.0,0,5.7,0.6
 401915630,2026-12-10T20:00Z,Sint-Truidense,Ajax Amsterdam,2,0,Sint-Truiden,Belgium,54.0,0.8,23.1,8.2
+401915731,2026-12-17T20:00Z,Ajax Amsterdam,Getafe,1,2,Amsterdam,Netherlands,13.0,0,8.9,5.3
+401915627,2026-12-17T20:00Z,AS Monaco,Lincoln Red Imps,6,0,Monaco,France,-9999.0,0,11.4,12.6
+401915626,2026-12-17T20:00Z,Atalanta,Mjällby AIF,4,0,Bergamo,Italy,249.0,1.5,6.7,4.3
+401915623,2026-12-17T20:00Z,Borac Banja Luka,Riga FC,0,6,Banja Luka,Bosnia and Herzegovina,151.0,0,5.6,2.7
+401915614,2026-12-17T20:00Z,Braga,Egnatia,4,2,Braga,Portugal,190.0,1.8,19.3,9.8
+401915615,2026-12-17T20:00Z,CSKA Sofia,FC Thun,4,1,Sofia,Bulgaria,562.0,0,2.2,2.6
+401915625,2026-12-17T20:00Z,FC Lugano,Sint-Truidense,2,0,Lugano,Switzerland,284.0,2.7,1.9,7.1
+401915730,2026-12-17T20:00Z,FC Midtjylland,Hajduk Split,0,0,Herning,Denmark,60.0,0,14.2,3.5
+401915729,2026-12-17T20:00Z,FC Nordsjælland,KuPS Kuopio,5,1,Farum,Denmark,33.0,0,6.9,0.2
+401915624,2026-12-17T20:00Z,FC Twente,Kairat Almaty,1,0,Enschede,Netherlands,45.0,0,10.5,4.7
+401915619,2026-12-17T20:00Z,Inter D'Escaldes,AGF,0,0,Encamp,Andorra,1257.0,0.7,1.9,3.6
+401915621,2026-12-17T20:00Z,Jablonec,Iberia 1999,1,0,Jablonec,Czechia,314.0,0,13.9,0.5
+401915618,2026-12-17T20:00Z,KAA Gent,SK Brann,2,0,Ghent,Belgium,10.0,0,12.2,7.8
+401915620,2026-12-17T20:00Z,Kauno Zalgiris,SC Freiburg,0,3,Kaunas,Lithuania,96.0,0,15.4,3.5
+401915617,2026-12-17T20:00Z,Pafos,Heart of Midlothian,0,2,Kolossi,Cyprus,54.0,0,5.9,6.8
+401915616,2026-12-17T20:00Z,Panathinaikos,Brighton & Hove Albion,1,1,Athens,Greece,70.0,0,0.6,10.0
+401915622,2026-12-17T20:00Z,Red Star Belgrade,Trabzonspor,2,1,Belgrade,Serbia,120.0,0,6.2,4.3
+401915613,2026-12-17T20:00Z,Universitatea Craiova,F.C. København,0,3,Craiova,Romania,105.0,0,0.7,1.4
