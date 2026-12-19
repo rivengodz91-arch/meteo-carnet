@@ -1,51 +1,32 @@
 {
- "maj": "2026-12-18T10:48+00:00",
+ "maj": "2026-12-19T10:18+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "L'Orange Bleue",
-      "titre": "L’enseigne de fitness L’Orange Bleue va ouvrir une nouvelle salle en Mayenne, en janvier 2027 - Ouest-France",
-      "source": "Ouest-France",
-      "publie": "Thu, 17 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWnFPQkdFWHdkM2Rkbzd1djBsMGxBc1FvdXV2X0hndmxZb2d0TFRzdVlub2NSWUpqdEhZZVdFOGtfaFFIWTZUeUJZbXVKOExReG53R3ZoUVVZN0hISFpQNXExQ1R2c2Q0N25mZ2Y0OElWY3UzWXdpOWdDNVlNMzdHVTVldkY2dlAxcGMyRHpPTnFweGdGNS1DNmxuZUZodjEzUnNNel93ZVZPZ202V2dIUWZTekdEeFVhVGZwSEFZZWFrSE93X1p2dnZlUDVWdXRkd1NmaDZaN0ZiOWF5UXZFNWFhRDVFVFVxVU9vdURn?oc=5"
-     }
-    ],
-    "requetes_ko": []
+    "nouveaux": [],
+    "requetes_ko": [
+     "Boulangerie Ange: HTTP Error 429: Too Many Requests"
+    ]
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "BODACC",
-      "fournisseur_connu": false,
-      "date": "2026-12-18",
-      "fournisseur": "CABINET SOLUTIONS ENERGIES",
-      "siren": "953365418",
-      "quoi": "Jugement de conversion en liquidation judiciaire",
-      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432720"
-     }
-    ],
-    "fournisseurs_suivis": 1477,
-    "erreurs": [
-     "presse: HTTP Error 429: Too Many Requests"
-    ]
+    "alertes": [],
+    "fournisseurs_suivis": 1477
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-18",
-    "moy_7j": 172.1,
-    "moy_30j": 215.3,
+    "dernier_jour": "2026-12-19",
+    "moy_7j": 152.8,
+    "moy_30j": 214.9,
     "moy_365j": 106.1,
-    "seuil_bas_20pct": 44.6,
-    "rang_7j_sur_an_pct": 84,
+    "seuil_bas_20pct": 45.1,
+    "rang_7j_sur_an_pct": 76,
     "alerte_deja_envoyee_le": "2026-12-16",
     "alerte": null
    }
