@@ -864,3 +864,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885027,2026-12-12T19:30Z,Dynamo Dresden,Energie Cottbus,3,0,Dresden,Germany,116.0,0.4,26.5,3.5
 401885022,2026-12-13T12:30Z,SpVgg Greuther Fürth,VfL Wolfsburg,0,2,Fürth,Germany,302.0,0.1,21.5,5.3
 401885028,2026-12-13T12:30Z,VfL Bochum,1. FC Heidenheim 1846,4,2,Bochum,Germany,102.0,0.4,20.0,8.5
+401885015,2026-12-18T17:30Z,1. FC Nürnberg,VfL Osnabruck,2,2,Nürnberg,Germany,300.0,0,8.7,2.5
+401885012,2026-12-18T17:30Z,Energie Cottbus,Holstein Kiel,1,0,Cottbus,Germany,80.0,0,12.2,3.4
