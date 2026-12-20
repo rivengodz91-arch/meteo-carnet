@@ -1035,3 +1035,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401884707,2026-12-13T16:30Z,TSG Hoffenheim,Bayern Munich,3,1,Sinsheim,Germany,162.0,0.2,20.1,5.9
 401884702,2026-12-13T18:30Z,Werder Bremen,Bayer Leverkusen,0,3,Bremen,Germany,17.0,0.9,18.7,7.6
 401884700,2026-12-18T19:30Z,Bayern Munich,Werder Bremen,2,0,München,Germany,524.0,0,2.5,0.8
+401884698,2026-12-19T14:30Z,Bayer Leverkusen,Eintracht Frankfurt,4,1,Leverkusen,Germany,52.0,0,17.5,10.1
+401884696,2026-12-19T14:30Z,FC Augsburg,SC Paderborn 07,3,2,Augsburg,Germany,489.0,0.1,5.6,3.8
+401884695,2026-12-19T14:30Z,Mainz,FC Cologne,2,2,Mainz,Germany,125.0,0.1,19.3,7.1
+401884692,2026-12-19T14:30Z,SV Elversberg,Hamburg SV,1,1,Spiesen-Elversberg,Germany,353.0,0.2,20.1,9.0
+401884699,2026-12-19T17:30Z,RB Leipzig,Borussia Dortmund,2,0,Leipzig,Germany,116.0,0,15.5,5.5

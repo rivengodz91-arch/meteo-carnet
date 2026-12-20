@@ -1922,3 +1922,14 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401880089,2026-12-12T15:00Z,Wolverhampton Wanderers,Millwall,1,1,Wolverhampton,England,160.0,0,12.2,9.2
 401880096,2026-12-13T14:00Z,Lincoln City,Norwich City,2,2,Lincoln,England,367.0,0,8.7,-3.4
 401880078,2026-12-18T20:00Z,West Bromwich Albion,Sheffield United,2,0,West Bromwich,England,165.0,0.1,16.0,6.8
+401880088,2026-12-19T12:30Z,Birmingham City,West Ham United,0,2,Birmingham,England,149.0,0,15.2,7.6
+401880087,2026-12-19T12:30Z,Bristol City,Cardiff City,1,4,Bristol,England,21.0,0,15.9,9.0
+401880083,2026-12-19T12:30Z,Millwall,Charlton Athletic,1,1,London,England,25.0,0,13.9,8.5
+401880080,2026-12-19T12:30Z,Swansea City,Preston North End,1,1,Swansea,Wales,18.0,0,20.8,9.1
+401880079,2026-12-19T12:30Z,Watford,Bolton Wanderers,3,2,Watford,England,77.0,0,18.8,8.4
+401880086,2026-12-19T15:00Z,Burnley,Stoke City,3,3,Burnley,England,140.0,0.2,9.0,6.0
+401880085,2026-12-19T15:00Z,Derby County,Lincoln City,1,1,Derby,England,55.0,0,9.2,7.9
+401880084,2026-12-19T15:00Z,Middlesbrough,Portsmouth,1,0,Middlesbrough,England,15.0,0,7.2,7.5
+401880082,2026-12-19T15:00Z,Norwich City,Wolverhampton Wanderers,3,1,Norwich,England,19.0,0,13.3,8.4
+401880081,2026-12-19T15:00Z,Southampton,Blackburn Rovers,3,2,Southampton,England,19.0,1.2,14.3,7.5
+401880077,2026-12-19T15:00Z,Wrexham,Queens Park Rangers,2,1,Wrexham,Wales,87.0,0,7.9,6.6

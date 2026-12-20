@@ -1289,3 +1289,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401879208,2026-12-13T16:30Z,Coventry City,Aston Villa,0,6,Coventry,England,89.0,0,12.1,7.6
 401879207,2026-12-13T19:00Z,Crystal Palace,Manchester United,2,1,London,England,25.0,0,9.8,6.6
 401879205,2026-12-14T20:00Z,Hull City,Tottenham Hotspur,2,0,Hull,England,8.0,0,19.3,11.8
+401879203,2026-12-19T12:30Z,Brentford,Newcastle United,1,4,Brentford,England,396.0,0,26.4,4.9
+401878740,2026-12-19T15:00Z,AFC Bournemouth,Coventry City,1,1,Bournemouth,England,19.0,3.8,29.4,9.0
+401879201,2026-12-19T15:00Z,Leeds United,Fulham,3,0,Leeds,England,50.0,0.1,5.8,7.4
+401879199,2026-12-19T15:00Z,Manchester City,Hull City,2,1,Manchester,England,51.0,0.1,5.7,7.1
+401879200,2026-12-19T17:30Z,Liverpool,Tottenham Hotspur,2,1,Liverpool,England,30.0,0,6.4,6.2

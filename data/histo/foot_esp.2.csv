@@ -1601,3 +1601,8 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401883088,2026-12-13T17:30Z,Mallorca,Burgos,1,0,Palma de Mallorca,Spain,4.0,0,5.2,13.1
 401883087,2026-12-13T20:00Z,Real Valladolid,Tenerife,2,1,Valladolid,Spain,702.0,0,4.2,0.4
 401882289,2026-12-14T19:30Z,Eldense,FC Andorra,1,2,Elda,Spain,412.0,0,2.1,8.8
+401883082,2026-12-19T13:00Z,CD Sabadell,Las Palmas,2,1,Sabadell,Spain,187.0,0,12.1,17.3
+401883083,2026-12-19T15:15Z,Ceuta,Eibar,0,2,Ceuta,Spain,22.0,2.1,41.8,17.2
+401883084,2026-12-19T17:30Z,Burgos,Girona,3,1,Burgos,Spain,863.0,0,25.2,4.7
+401882285,2026-12-19T17:30Z,Real Sociedad II,Córdoba,2,2,San Sebastian,Spain,74.0,0,32.7,10.3
+401883086,2026-12-19T20:00Z,Almería,Real Valladolid,1,3,Almería,Spain,21.0,0,14.4,16.3
