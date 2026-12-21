@@ -186,6 +186,24 @@
    "quoi": "Jugement de conversion en liquidation judiciaire",
    "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602432720",
    "vu_le": "2026-12-18"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-21",
+   "fournisseur": "LAURMEN EOLE",
+   "siren": "877636829",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/877636829",
+   "vu_le": "2026-12-21"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-21",
+   "fournisseur": "LA REGIE DES ENERGIES",
+   "siren": "103134730",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/103134730",
+   "vu_le": "2026-12-21"
   }
  ]
 }

@@ -1,45 +1,137 @@
 {
- "maj": "2026-12-20T10:24+00:00",
+ "maj": "2026-12-21T12:20+00:00",
  "robots": {
-  "presse": {
+  "ouvertures": {
    "statut": "ok",
    "resultat": {
+    "reseaux": {
+     "Boulangerie Ange": {
+      "statut": "ok",
+      "magasins": 332,
+      "nouveaux": 2,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 2
+     },
+     "Biocoop": {
+      "statut": "ok",
+      "magasins": 726,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "5àSec": {
+      "statut": "ok",
+      "magasins": 197,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Tutti Pizza": {
+      "statut": "ok",
+      "magasins": 73,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Moustache Glaces": {
+      "statut": "ok",
+      "magasins": 51,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Fitness Park": {
+      "statut": "ok",
+      "magasins": 867,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Keep Cool": {
+      "statut": "ok",
+      "magasins": 245,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 1
+     },
+     "L'Orange Bleue": {
+      "statut": "ok",
+      "magasins": 403,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 1
+     }
+    },
     "nouveaux": [
      {
-      "reseau": "L'Orange Bleue",
-      "titre": "Verton : une nouvelle salle de sport L’Orange bleue ouvre ses portes - Nord Littoral",
-      "source": "Nord Littoral",
-      "publie": "Sat, 19 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkxXLUt1clg3aDA2b19HOXFzRjVfNF9oZnowSHpnM2pmcUs5UWJRSlF0aVlrMWZMTEdvMVJNRW5iNlEzSGp6aHNBckFvRExUN09Ba1I2MXplS2hCMmxJbGRaeWQ4OFZySmc5Q0lxNnllZE5GZHA1anhDYXUybjVHRkdjVE5OT0tubXJWRG05YVhiQktMd2pWOXUxRThfMVhVRXI3d0lJTGY3cUFzY3k0MUpNOS1WZkN1Uk5CMQ?oc=5"
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-haudainville/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-egreve/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Fitness Park",
+      "lien": "https://www.fitnesspark.fr/club/bry-sur-marne/",
+      "cp": "94360",
+      "ville": "Bry-sur-Marne"
      },
      {
       "reseau": "L'Orange Bleue",
-      "titre": "Verton : la nouvelle salle de sport l'Orange Bleue - Orange Actualités",
-      "source": "Orange Actualités",
-      "publie": "Sat, 19 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbW5WNTJrT1ZGSmhFZXBGS2xYbUpzX2FfUUFlX1hMOEdqblNRQ2g5QzI3WmlyVGFlSkVqc1R6Qk1jOWtYYmtObi00TV9saE9yYlk1bGc4ZlNta00yaVNYSUNGQUVCNllodkk5QjlnWkh2czE4aW1kbWw4amxfOXlRMUhJZW1jdlBEamVCUmJqZkl3RWVFb3VnNXl4Y1VzODdqSjFpM2NydjJ0Rk51NmNV?oc=5"
+      "lien": "https://www.lorangebleue.fr/clubs/gujan-mestras/",
+      "cp": "33470",
+      "ville": "GUJAN-MESTRAS"
      }
-    ],
-    "requetes_ko": []
+    ]
+   }
+  },
+  "presse": {
+   "statut": "ok",
+   "resultat": {
+    "nouveaux": [],
+    "requetes_ko": [
+     "Kyriad: HTTP Error 429: Too Many Requests",
+     "B&B Hotels: HTTP Error 429: Too Many Requests"
+    ]
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
-    "fournisseurs_suivis": 1477
+    "alertes": [
+     {
+      "source": "Registre",
+      "date": "2026-12-21",
+      "fournisseur": "LAURMEN EOLE",
+      "siren": "877636829",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/877636829"
+     },
+     {
+      "source": "Registre",
+      "date": "2026-12-21",
+      "fournisseur": "LA REGIE DES ENERGIES",
+      "siren": "103134730",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/103134730"
+     }
+    ],
+    "fournisseurs_suivis": 1475
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-20",
-    "moy_7j": 143.9,
-    "moy_30j": 216.1,
-    "moy_365j": 106.2,
+    "dernier_jour": "2026-12-21",
+    "moy_7j": 143.0,
+    "moy_30j": 217.9,
+    "moy_365j": 106.5,
     "seuil_bas_20pct": 45.1,
-    "rang_7j_sur_an_pct": 75,
+    "rang_7j_sur_an_pct": 74,
     "alerte_deja_envoyee_le": "2026-12-16",
     "alerte": null
    }

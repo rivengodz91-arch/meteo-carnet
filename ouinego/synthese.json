@@ -755,10 +755,56 @@
      "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbW5WNTJrT1ZGSmhFZXBGS2xYbUpzX2FfUUFlX1hMOEdqblNRQ2g5QzI3WmlyVGFlSkVqc1R6Qk1jOWtYYmtObi00TV9saE9yYlk1bGc4ZlNta00yaVNYSUNGQUVCNllodkk5QjlnWkh2czE4aW1kbWw4amxfOXlRMUhJZW1jdlBEamVCUmJqZkl3RWVFb3VnNXl4Y1VzODdqSjFpM2NydjJ0Rk51NmNV?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "ouvertures": [
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-haudainville/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Boulangerie Ange",
+     "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-egreve/",
+     "adresse": "non lue sur la page, à vérifier"
+    },
+    {
+     "reseau": "Fitness Park",
+     "lien": "https://www.fitnesspark.fr/club/bry-sur-marne/",
+     "cp": "94360",
+     "ville": "Bry-sur-Marne"
+    },
+    {
+     "reseau": "L'Orange Bleue",
+     "lien": "https://www.lorangebleue.fr/clubs/gujan-mestras/",
+     "cp": "33470",
+     "ville": "GUJAN-MESTRAS"
+    }
+   ],
+   "fournisseurs": [
+    {
+     "source": "Registre",
+     "date": "2026-12-21",
+     "fournisseur": "LAURMEN EOLE",
+     "siren": "877636829",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/877636829"
+    },
+    {
+     "source": "Registre",
+     "date": "2026-12-21",
+     "fournisseur": "LA REGIE DES ENERGIES",
+     "siren": "103134730",
+     "quoi": "société cessée (radiée du registre)",
+     "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/103134730"
+    }
+   ]
   }
  ],
- "maj": "2026-12-20T10:24+00:00",
+ "maj": "2026-12-21T12:20+00:00",
  "etat": {
+  "ouvertures": "ok",
   "presse": "ok",
   "fournisseurs": "ok",
   "prix": "ok"

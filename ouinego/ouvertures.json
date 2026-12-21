@@ -159,6 +159,32 @@
    "cp": "69002",
    "ville": "LYON",
    "date": "2026-12-14"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-haudainville/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-12-21"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-egreve/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-12-21"
+  },
+  {
+   "reseau": "Fitness Park",
+   "lien": "https://www.fitnesspark.fr/club/bry-sur-marne/",
+   "cp": "94360",
+   "ville": "Bry-sur-Marne",
+   "date": "2026-12-21"
+  },
+  {
+   "reseau": "L'Orange Bleue",
+   "lien": "https://www.lorangebleue.fr/clubs/gujan-mestras/",
+   "cp": "33470",
+   "ville": "GUJAN-MESTRAS",
+   "date": "2026-12-21"
   }
  ]
 }
