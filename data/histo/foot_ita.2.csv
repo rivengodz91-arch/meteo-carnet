@@ -1347,3 +1347,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401899482,2026-12-19T14:00Z,Vicenza,Sudtirol,0,1,Vicenza,Italy,39.0,0,13.4,11.2
 401899485,2026-12-19T16:15Z,Empoli,Sampdoria,2,0,Empoli,Italy,28.0,1.5,7.7,13.0
 401899489,2026-12-19T18:30Z,Ascoli,Modena,0,2,Ascoli Piceno,Italy,154.0,0,4.3,12.0
+401899486,2026-12-20T14:00Z,Catanzaro,Arezzo,1,1,Catanzaro,Italy,320.0,0,17.6,16.5
+401899480,2026-12-20T16:15Z,Palermo,Virtus Entella,5,0,Palermo,Italy,14.0,0,8.1,16.6

@@ -1294,3 +1294,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401879201,2026-12-19T15:00Z,Leeds United,Fulham,3,0,Leeds,England,50.0,0.1,5.8,7.4
 401879199,2026-12-19T15:00Z,Manchester City,Hull City,2,1,Manchester,England,51.0,0.1,5.7,7.1
 401879200,2026-12-19T17:30Z,Liverpool,Tottenham Hotspur,2,1,Liverpool,England,30.0,0,6.4,6.2
+401878739,2026-12-20T14:00Z,Brighton & Hove Albion,Ipswich Town,4,0,Falmer,England,97.0,0,23.1,7.4
+401879198,2026-12-20T14:00Z,Nottingham Forest,Everton,2,1,Nottingham,England,46.0,0,12.5,7.6
+401878738,2026-12-20T14:00Z,Sunderland,Crystal Palace,2,2,Sunderland,England,36.0,0.5,21.7,7.7
+401879204,2026-12-20T16:30Z,Arsenal,Manchester United,3,2,London,England,25.0,0,15.9,8.2

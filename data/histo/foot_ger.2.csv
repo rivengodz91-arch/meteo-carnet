@@ -870,3 +870,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885019,2026-12-19T12:00Z,St. Pauli,Hertha Berlin,1,4,Hamburg Norderstedt,Germany,,,,
 401885020,2026-12-19T12:00Z,VfL Wolfsburg,Arminia Bielefeld,1,1,Wolfsburg,Germany,65.0,0,17.0,9.4
 401885014,2026-12-19T19:30Z,VfL Bochum,1. FC Magdeburg,2,3,Bochum,Germany,102.0,0.3,18.2,8.9
+401885018,2026-12-20T12:30Z,1. FC Heidenheim 1846,TSV Eintracht Braunschweig,3,2,Heidenheim,Germany,494.0,0.2,11.1,5.7
+401885017,2026-12-20T12:30Z,Hannover 96,Kaiserslautern,3,1,Hannover,Germany,57.0,0,9.8,7.4
+401885016,2026-12-20T12:30Z,SV Darmstadt 98,SpVgg Greuther Fürth,2,0,Darmstadt,Germany,148.0,0,4.3,10.5

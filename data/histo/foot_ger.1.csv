@@ -1040,3 +1040,6 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401884695,2026-12-19T14:30Z,Mainz,FC Cologne,2,2,Mainz,Germany,125.0,0.1,19.3,7.1
 401884692,2026-12-19T14:30Z,SV Elversberg,Hamburg SV,1,1,Spiesen-Elversberg,Germany,353.0,0.2,20.1,9.0
 401884699,2026-12-19T17:30Z,RB Leipzig,Borussia Dortmund,2,0,Leipzig,Germany,116.0,0,15.5,5.5
+401884697,2026-12-20T14:30Z,SC Freiburg,VfB Stuttgart,2,1,Freiburg im Breisgau,Germany,278.0,0,8.0,8.8
+401884694,2026-12-20T16:30Z,1. FC Union Berlin,TSG Hoffenheim,1,5,Berlin,Germany,74.0,2.9,2.9,3.6
+401884693,2026-12-20T18:30Z,Schalke 04,Borussia Mönchengladbach,2,1,Gelsenkirchen,Germany,48.0,0,5.2,8.0

@@ -811,3 +811,7 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401896706,2026-12-19T15:00Z,Volos NFC,Levadiakos,2,2,Volos,Greece,52.0,0,0.6,10.6
 401896708,2026-12-19T17:30Z,Asteras Tripoli,PAOK,1,2,Tripoli,Greece,660.0,0,9.7,8.9
 401896705,2026-12-19T18:00Z,Kifisia,Atromitos,2,1,Athens,Greece,70.0,0,3.0,13.4
+401896704,2026-12-20T15:00Z,Olympiacos,Panetolikos,4,0,Piraeus,Greece,29.0,0,15.7,16.4
+401896801,2026-12-20T15:30Z,Panathinaikos,Iraklis,3,1,Athens,Greece,70.0,0.1,15.0,15.3
+401896802,2026-12-20T16:30Z,OFI Crete,Kalamata,1,0,Crete,Greece,1585.0,0,8.1,2.9
+401896707,2026-12-20T17:30Z,Aris,AEK Athens,0,0,Thessaloniki,Greece,-9999.0,0,1.9,8.9

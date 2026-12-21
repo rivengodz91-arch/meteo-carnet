@@ -616,3 +616,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878306,2026-12-19T15:00Z,Hibernian,St Johnstone,2,2,Edinburgh,Scotland,66.0,0,1.6,7.4
 401878305,2026-12-19T15:00Z,Motherwell,Dundee,2,0,Motherwell,Scotland,87.0,1.6,23.5,19.7
 401878303,2026-12-19T15:00Z,St Mirren,Falkirk,2,2,Paisley,Scotland,50.0,0.4,3.7,6.6
+401878308,2026-12-20T12:00Z,Aberdeen,Celtic,0,3,Aberdeen,Scotland,13.0,0.2,33.0,6.7
+401878304,2026-12-20T14:30Z,Rangers,Heart of Midlothian,4,1,Glasgow,Scotland,40.0,0,12.8,7.4
