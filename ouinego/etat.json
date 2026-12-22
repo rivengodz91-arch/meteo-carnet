@@ -1,124 +1,28 @@
 {
- "maj": "2026-12-21T12:20+00:00",
+ "maj": "2026-12-22T12:05+00:00",
  "robots": {
-  "ouvertures": {
-   "statut": "ok",
-   "resultat": {
-    "reseaux": {
-     "Boulangerie Ange": {
-      "statut": "ok",
-      "magasins": 332,
-      "nouveaux": 2,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 2
-     },
-     "Biocoop": {
-      "statut": "ok",
-      "magasins": 726,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "5àSec": {
-      "statut": "ok",
-      "magasins": 197,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Tutti Pizza": {
-      "statut": "ok",
-      "magasins": 73,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Moustache Glaces": {
-      "statut": "ok",
-      "magasins": 51,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Fitness Park": {
-      "statut": "ok",
-      "magasins": 867,
-      "nouveaux": 1,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 0
-     },
-     "Keep Cool": {
-      "statut": "ok",
-      "magasins": 245,
-      "nouveaux": 0,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 1
-     },
-     "L'Orange Bleue": {
-      "statut": "ok",
-      "magasins": 403,
-      "nouveaux": 1,
-      "pages_sans_magasin_ignorees": 0,
-      "disparus": 1
-     }
-    },
-    "nouveaux": [
-     {
-      "reseau": "Boulangerie Ange",
-      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-haudainville/",
-      "adresse": "non lue sur la page, à vérifier"
-     },
-     {
-      "reseau": "Boulangerie Ange",
-      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-saint-egreve/",
-      "adresse": "non lue sur la page, à vérifier"
-     },
-     {
-      "reseau": "Fitness Park",
-      "lien": "https://www.fitnesspark.fr/club/bry-sur-marne/",
-      "cp": "94360",
-      "ville": "Bry-sur-Marne"
-     },
-     {
-      "reseau": "L'Orange Bleue",
-      "lien": "https://www.lorangebleue.fr/clubs/gujan-mestras/",
-      "cp": "33470",
-      "ville": "GUJAN-MESTRAS"
-     }
-    ]
-   }
-  },
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [],
+    "nouveaux": [
+     {
+      "reseau": "B&B Hotels",
+      "titre": "B&B HOTELS annonce l’ouverture de deux nouvelles adresses dans le Finistère, à Brest et Landivisiau - cequepensentleshommes.fr",
+      "source": "cequepensentleshommes.fr",
+      "publie": "Tue, 22 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcmR3bWV6MXk2eWppbHA2aThhT1g0VXNLdVlPQU0ta2ZCOXZER1Y4T2VpTVNoZFFpQU12VmNRa1d3MjYyc0dyN3VKR3JkNnhCYVJHdnJRbjJyVkxiNmtTdFBHbTM5eUotUWgyQlVGTGpHU3FRVW1meUNLSTNzTm1XRzY3c0FnRFVBNnc0T2FJb3Z6Zy05dlRoTmV4UVBhMnUxX0k3dDFWSEh1a2xyM2liZ3FERUpmMlRTdXc4aEhQTldraktqa19QWjZXRk52R0FTc2pfeDA5X3c?oc=5"
+     }
+    ],
     "requetes_ko": [
-     "Kyriad: HTTP Error 429: Too Many Requests",
-     "B&B Hotels: HTTP Error 429: Too Many Requests"
+     "Wefit: HTTP Error 429: Too Many Requests",
+     "5àSec: HTTP Error 429: Too Many Requests"
     ]
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "Registre",
-      "date": "2026-12-21",
-      "fournisseur": "LAURMEN EOLE",
-      "siren": "877636829",
-      "quoi": "société cessée (radiée du registre)",
-      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/877636829"
-     },
-     {
-      "source": "Registre",
-      "date": "2026-12-21",
-      "fournisseur": "LA REGIE DES ENERGIES",
-      "siren": "103134730",
-      "quoi": "société cessée (radiée du registre)",
-      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/103134730"
-     }
-    ],
+    "alertes": [],
     "fournisseurs_suivis": 1475
    }
   },
@@ -126,10 +30,10 @@
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-21",
+    "dernier_jour": "2026-12-22",
     "moy_7j": 143.0,
-    "moy_30j": 217.9,
-    "moy_365j": 106.5,
+    "moy_30j": 220.5,
+    "moy_365j": 106.8,
     "seuil_bas_20pct": 45.1,
     "rang_7j_sur_an_pct": 74,
     "alerte_deja_envoyee_le": "2026-12-16",
