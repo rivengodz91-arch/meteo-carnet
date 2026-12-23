@@ -812,9 +812,29 @@
      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcmR3bWV6MXk2eWppbHA2aThhT1g0VXNLdVlPQU0ta2ZCOXZER1Y4T2VpTVNoZFFpQU12VmNRa1d3MjYyc0dyN3VKR3JkNnhCYVJHdnJRbjJyVkxiNmtTdFBHbTM5eUotUWgyQlVGTGpHU3FRVW1meUNLSTNzTm1XRzY3c0FnRFVBNnc0T2FJb3Z6Zy05dlRoTmV4UVBhMnUxX0k3dDFWSEh1a2xyM2liZ3FERUpmMlRTdXc4aEhQTldraktqa19QWjZXRk52R0FTc2pfeDA5X3c?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "presse": [
+    {
+     "reseau": "Domino's",
+     "titre": "Domino’s Pizza rouvre à Herentals avec un franchisé de 26 ans, ex-employé - L’Express Franchise",
+     "source": "L’Express Franchise",
+     "publie": "Tue, 22 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0V1aHR3WWFwb3FZbVhLaGJZYnEwdFVEUkJ0TmVRYUtlbFI0NkFhNGpoOURoZjV5YkdtamExaVc5RW1uZ2JEN2JOOTA2NzBFMjBOejl3aEFVTkRJYjJUZFN5OGRlUlcxLXNVYUxZWjdzVEZRMG1Ncl9GLURHR21Zd0s0cFVaZFA2M1JlYWJXc1FnODh6ZVVwNWFn?oc=5"
+    },
+    {
+     "reseau": "Biocoop",
+     "titre": "Préparez vos fêtes de fin d’année avec Biocoop Le Grenier : découvrez la sélection festive et bio ! - Alpes 1",
+     "source": "Alpes 1",
+     "publie": "Tue, 22 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCR3VsdzYzN1FhSWcyQXQ0aGZBZ2pEVjRzY1VrbXBUUWZtbmV5OU5MUmhvS1RnbTJENkxjckRTZlNhaWI0LTJaWDNVbmNoY21abndJMkI4cUdEWk5kRVJwSFZOMkVWNGJlRFppS1duZ0tvZmwwbjYxcGlleTg3QQ?oc=5"
+    }
+   ],
+   "prix": "Prix spot en forte baisse : moyenne 7 jours 141 €/MWh, soit 35 % sous la moyenne 30 jours (217 €/MWh)."
   }
  ],
- "maj": "2026-12-22T12:05+00:00",
+ "maj": "2026-12-23T11:49+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
