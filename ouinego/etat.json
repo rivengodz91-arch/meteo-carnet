@@ -1,25 +1,10 @@
 {
- "maj": "2026-12-23T11:49+00:00",
+ "maj": "2026-12-24T11:56+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "Domino's",
-      "titre": "Domino’s Pizza rouvre à Herentals avec un franchisé de 26 ans, ex-employé - L’Express Franchise",
-      "source": "L’Express Franchise",
-      "publie": "Tue, 22 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0V1aHR3WWFwb3FZbVhLaGJZYnEwdFVEUkJ0TmVRYUtlbFI0NkFhNGpoOURoZjV5YkdtamExaVc5RW1uZ2JEN2JOOTA2NzBFMjBOejl3aEFVTkRJYjJUZFN5OGRlUlcxLXNVYUxZWjdzVEZRMG1Ncl9GLURHR21Zd0s0cFVaZFA2M1JlYWJXc1FnODh6ZVVwNWFn?oc=5"
-     },
-     {
-      "reseau": "Biocoop",
-      "titre": "Préparez vos fêtes de fin d’année avec Biocoop Le Grenier : découvrez la sélection festive et bio ! - Alpes 1",
-      "source": "Alpes 1",
-      "publie": "Tue, 22 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCR3VsdzYzN1FhSWcyQXQ0aGZBZ2pEVjRzY1VrbXBUUWZtbmV5OU5MUmhvS1RnbTJENkxjckRTZlNhaWI0LTJaWDNVbmNoY21abndJMkI4cUdEWk5kRVJwSFZOMkVWNGJlRFppS1duZ0tvZmwwbjYxcGlleTg3QQ?oc=5"
-     }
-    ],
+    "nouveaux": [],
     "requetes_ko": []
    }
   },
@@ -31,17 +16,8 @@
    }
   },
   "prix": {
-   "statut": "ok",
-   "resultat": {
-    "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-23",
-    "moy_7j": 141.4,
-    "moy_30j": 217.4,
-    "moy_365j": 107.0,
-    "seuil_bas_20pct": 45.1,
-    "rang_7j_sur_an_pct": 73,
-    "alerte": "Prix spot en forte baisse : moyenne 7 jours 141 €/MWh, soit 35 % sous la moyenne 30 jours (217 €/MWh)."
-   }
+   "statut": "erreur",
+   "detail": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  }
 }

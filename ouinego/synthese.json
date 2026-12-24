@@ -834,10 +834,10 @@
    "prix": "Prix spot en forte baisse : moyenne 7 jours 141 €/MWh, soit 35 % sous la moyenne 30 jours (217 €/MWh)."
   }
  ],
- "maj": "2026-12-23T11:49+00:00",
+ "maj": "2026-12-24T11:56+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
-  "prix": "ok"
+  "prix": "erreur"
  }
 }
