@@ -832,9 +832,21 @@
     }
    ],
    "prix": "Prix spot en forte baisse : moyenne 7 jours 141 €/MWh, soit 35 % sous la moyenne 30 jours (217 €/MWh)."
+  },
+  {
+   "date": "2026-12-25",
+   "presse": [
+    {
+     "reseau": "Domino's",
+     "titre": "Domino’s Pizza ouvre à Anvers Linkeroever avec un ex-livreur de 24 ans - L’Express Franchise",
+     "source": "L’Express Franchise",
+     "publie": "Tue, 22 Dec 2026",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVzVnZOdVBPWk9NMHBObWNfc1dKQWdRbS1vd1E3V19SY0NaT0stOXpZSmZIWTJrVlBkZ3pJUUQ1eC1KdDUzajNSZzlmMWlnOHl1dFdTZ3FiU2M0b0VYRHZUUzNsa0wta2FZWDUzd0FWWi1adERKQnM2RTBQZjJjd0F6elJkN2VNR3RsS0tKck40Si0ydVE?oc=5"
+    }
+   ]
   }
  ],
- "maj": "2026-12-24T11:56+00:00",
+ "maj": "2026-12-25T11:47+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
