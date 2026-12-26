@@ -204,6 +204,16 @@
    "quoi": "société cessée (radiée du registre)",
    "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/103134730",
    "vu_le": "2026-12-21"
+  },
+  {
+   "source": "BODACC",
+   "fournisseur_connu": false,
+   "date": "2026-12-26",
+   "fournisseur": "MCM NEGOCE",
+   "siren": "949278196",
+   "quoi": "Jugement de conversion en liquidation judiciaire",
+   "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482554",
+   "vu_le": "2026-12-26"
   }
  ]
 }

@@ -1,25 +1,27 @@
 {
- "maj": "2026-12-25T11:47+00:00",
+ "maj": "2026-12-26T11:16+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "Domino's",
-      "titre": "Domino’s Pizza ouvre à Anvers Linkeroever avec un ex-livreur de 24 ans - L’Express Franchise",
-      "source": "L’Express Franchise",
-      "publie": "Tue, 22 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVzVnZOdVBPWk9NMHBObWNfc1dKQWdRbS1vd1E3V19SY0NaT0stOXpZSmZIWTJrVlBkZ3pJUUQ1eC1KdDUzajNSZzlmMWlnOHl1dFdTZ3FiU2M0b0VYRHZUUzNsa0wta2FZWDUzd0FWWi1adERKQnM2RTBQZjJjd0F6elJkN2VNR3RsS0tKck40Si0ydVE?oc=5"
-     }
-    ],
+    "nouveaux": [],
     "requetes_ko": []
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
+    "alertes": [
+     {
+      "source": "BODACC",
+      "fournisseur_connu": false,
+      "date": "2026-12-26",
+      "fournisseur": "MCM NEGOCE",
+      "siren": "949278196",
+      "quoi": "Jugement de conversion en liquidation judiciaire",
+      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482554"
+     }
+    ],
     "fournisseurs_suivis": 1475
    }
   },

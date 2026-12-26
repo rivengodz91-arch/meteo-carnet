@@ -844,9 +844,23 @@
      "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVVzVnZOdVBPWk9NMHBObWNfc1dKQWdRbS1vd1E3V19SY0NaT0stOXpZSmZIWTJrVlBkZ3pJUUQ1eC1KdDUzajNSZzlmMWlnOHl1dFdTZ3FiU2M0b0VYRHZUUzNsa0wta2FZWDUzd0FWWi1adERKQnM2RTBQZjJjd0F6elJkN2VNR3RsS0tKck40Si0ydVE?oc=5"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "fournisseurs": [
+    {
+     "source": "BODACC",
+     "fournisseur_connu": false,
+     "date": "2026-12-26",
+     "fournisseur": "MCM NEGOCE",
+     "siren": "949278196",
+     "quoi": "Jugement de conversion en liquidation judiciaire",
+     "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482554"
+    }
+   ]
   }
  ],
- "maj": "2026-12-25T11:47+00:00",
+ "maj": "2026-12-26T11:16+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
