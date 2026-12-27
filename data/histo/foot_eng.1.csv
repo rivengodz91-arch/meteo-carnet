@@ -1299,3 +1299,10 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878738,2026-12-20T14:00Z,Sunderland,Crystal Palace,2,2,Sunderland,England,36.0,0.5,21.7,7.7
 401879204,2026-12-20T16:30Z,Arsenal,Manchester United,3,2,London,England,25.0,0,15.9,8.2
 401879202,2026-12-21T20:00Z,Chelsea,Aston Villa,0,2,London,England,25.0,0.6,15.7,8.5
+401878737,2026-12-26T12:30Z,Aston Villa,Leeds United,2,0,Birmingham,England,149.0,0.3,26.9,10.8
+401879197,2026-12-26T15:00Z,Everton,Sunderland,0,2,Liverpool,England,30.0,1.0,20.3,6.8
+401878734,2026-12-26T15:00Z,Fulham,Brighton & Hove Albion,0,4,London,England,25.0,1.1,25.4,11.5
+401879196,2026-12-26T15:00Z,Ipswich Town,Brentford,0,0,Ipswich,England,18.0,0,28.8,11.3
+401878731,2026-12-26T15:00Z,Tottenham Hotspur,AFC Bournemouth,1,0,London,England,25.0,1.1,25.4,11.5
+401878733,2026-12-26T17:30Z,Hull City,Liverpool,1,1,Hull,England,8.0,0.5,20.3,6.1
+401878732,2026-12-26T20:00Z,Newcastle United,Manchester City,1,2,Newcastle-upon-Tyne,England,54.0,0,22.8,5.5

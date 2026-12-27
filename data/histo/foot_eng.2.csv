@@ -1933,3 +1933,15 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401880082,2026-12-19T15:00Z,Norwich City,Wolverhampton Wanderers,3,1,Norwich,England,19.0,0,13.3,8.4
 401880081,2026-12-19T15:00Z,Southampton,Blackburn Rovers,3,2,Southampton,England,19.0,1.2,14.3,7.5
 401880077,2026-12-19T15:00Z,Wrexham,Queens Park Rangers,2,1,Wrexham,Wales,87.0,0,7.9,6.6
+401880075,2026-12-26T12:30Z,Bolton Wanderers,Burnley,2,1,Bolton,England,105.0,4.5,24.9,8.8
+401879681,2026-12-26T12:30Z,Sheffield United,Middlesbrough,1,0,Sheffield,England,75.0,0.8,29.1,11.6
+401880076,2026-12-26T15:00Z,Blackburn Rovers,Birmingham City,0,2,Blackburn,England,121.0,2.1,23.1,6.0
+401880074,2026-12-26T15:00Z,Cardiff City,Millwall,0,1,Cardiff,Wales,17.0,1.6,25.0,7.4
+401880073,2026-12-26T15:00Z,Charlton Athletic,Southampton,2,1,London,England,25.0,1.1,25.4,11.5
+401880072,2026-12-26T15:00Z,Lincoln City,West Bromwich Albion,0,0,Lincoln,England,367.0,0,12.0,1.5
+401880071,2026-12-26T15:00Z,Portsmouth,Watford,4,4,Portsmouth,England,6.0,2.4,40.2,11.6
+401880070,2026-12-26T15:00Z,Preston North End,Derby County,1,1,Preston,England,34.0,1.8,21.0,6.8
+401880069,2026-12-26T15:00Z,Queens Park Rangers,Bristol City,1,1,London,England,25.0,1.1,25.4,11.5
+401879680,2026-12-26T15:00Z,Stoke City,Wrexham,1,2,Stoke-on-Trent,England,114.0,1.9,20.6,6.1
+401879679,2026-12-26T15:00Z,West Ham United,Norwich City,1,1,London,England,25.0,1.1,25.4,11.5
+401879678,2026-12-26T15:00Z,Wolverhampton Wanderers,Swansea City,2,2,Wolverhampton,England,160.0,1.9,21.4,6.2
