@@ -860,10 +860,10 @@
    ]
   }
  ],
- "maj": "2026-12-26T11:16+00:00",
+ "maj": "2026-12-27T11:26+00:00",
  "etat": {
   "presse": "ok",
   "fournisseurs": "ok",
-  "prix": "erreur"
+  "prix": "ok"
  }
 }

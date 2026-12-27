@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T11:16+00:00",
+ "maj": "2026-12-27T11:26+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
@@ -11,23 +11,23 @@
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [
-     {
-      "source": "BODACC",
-      "fournisseur_connu": false,
-      "date": "2026-12-26",
-      "fournisseur": "MCM NEGOCE",
-      "siren": "949278196",
-      "quoi": "Jugement de conversion en liquidation judiciaire",
-      "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482554"
-     }
-    ],
+    "alertes": [],
     "fournisseurs_suivis": 1475
    }
   },
   "prix": {
-   "statut": "erreur",
-   "detail": "HTTPError: HTTP Error 503: Service Unavailable"
+   "statut": "ok",
+   "resultat": {
+    "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
+    "dernier_jour": "2026-12-27",
+    "moy_7j": 118.0,
+    "moy_30j": 192.0,
+    "moy_365j": 107.2,
+    "seuil_bas_20pct": 45.2,
+    "rang_7j_sur_an_pct": 65,
+    "alerte_deja_envoyee_le": "2026-12-23",
+    "alerte": null
+   }
   }
  }
 }
