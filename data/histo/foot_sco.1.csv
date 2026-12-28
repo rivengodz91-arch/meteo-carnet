@@ -623,3 +623,4 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401878300,2026-12-26T15:00Z,Falkirk,Dundee United,0,1,Falkirk,Scotland,25.0,0.3,21.7,5.4
 401878297,2026-12-26T15:00Z,St Johnstone,Aberdeen,2,3,Perth,Scotland,34.0,0,7.2,20.3
 401878298,2026-12-26T17:45Z,Kilmarnock,Rangers,1,4,Kilmarnock,Scotland,39.0,0.3,26.3,5.7
+401878299,2026-12-27T12:00Z,Heart of Midlothian,Hibernian,1,0,Edinburgh,Scotland,66.0,0.1,27.0,7.5

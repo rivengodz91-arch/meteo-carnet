@@ -1350,3 +1350,12 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401899486,2026-12-20T14:00Z,Catanzaro,Arezzo,1,1,Catanzaro,Italy,320.0,0,17.6,16.5
 401899480,2026-12-20T16:15Z,Palermo,Virtus Entella,5,0,Palermo,Italy,14.0,0,8.1,16.6
 401899478,2026-12-26T16:15Z,US Avellino,Juve Stabia,6,0,Avellino,Italy,348.0,0,17.2,8.1
+401899473,2026-12-27T11:30Z,Modena,Palermo,1,1,Modena,Italy,34.0,0,4.6,2.6
+401899479,2026-12-27T14:00Z,Arezzo,Vicenza,1,1,Arezzo,Italy,296.0,0,3.0,10.0
+401899477,2026-12-27T14:00Z,Catanzaro,Empoli,0,0,Catanzaro,Italy,320.0,0,23.1,12.7
+401899475,2026-12-27T14:00Z,Cremonese,Ascoli,1,1,Cremona,Italy,45.0,0,1.7,3.9
+401899474,2026-12-27T14:00Z,Mantova,Padova,1,0,Mantova,Italy,209.0,0,4.8,6.0
+401899471,2026-12-27T14:00Z,Sudtirol,Carrarese,0,3,Bolzano,Italy,262.0,0.2,4.0,9.8
+401899470,2026-12-27T14:00Z,Virtus Entella,Benevento,1,0,Chiavari,Italy,5.0,0,3.2,12.8
+401899476,2026-12-27T16:15Z,Cesena,Pisa,2,0,Cesena,Italy,44.0,0,8.2,4.4
+401899472,2026-12-27T18:30Z,Sampdoria,Hellas Verona,2,3,Genova,Italy,3.0,0.2,3.6,5.0
