@@ -214,6 +214,33 @@
    "quoi": "Jugement de conversion en liquidation judiciaire",
    "lien": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602482554",
    "vu_le": "2026-12-26"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-28",
+   "fournisseur": "HACHEMI DJAICH",
+   "siren": "851461657",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/851461657",
+   "vu_le": "2026-12-28"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-28",
+   "fournisseur": "YOUSSEF HASNAOUI (HSN SERVICES)",
+   "siren": "953823952",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/953823952",
+   "vu_le": "2026-12-28"
+  },
+  {
+   "source": "Registre",
+   "date": "2026-12-28",
+   "fournisseur": "JILI LOGISTIQUE",
+   "siren": "878517531",
+   "quoi": "société cessée (radiée du registre)",
+   "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/878517531",
+   "vu_le": "2026-12-28"
   }
  ]
 }

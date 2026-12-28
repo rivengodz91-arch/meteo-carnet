@@ -1,30 +1,151 @@
 {
- "maj": "2026-12-27T11:26+00:00",
+ "maj": "2026-12-28T13:41+00:00",
  "robots": {
+  "ouvertures": {
+   "statut": "ok",
+   "resultat": {
+    "reseaux": {
+     "Boulangerie Ange": {
+      "statut": "ok",
+      "magasins": 331,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 2
+     },
+     "Biocoop": {
+      "statut": "ok",
+      "magasins": 726,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "5àSec": {
+      "statut": "ok",
+      "magasins": 197,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Tutti Pizza": {
+      "statut": "ok",
+      "magasins": 73,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Moustache Glaces": {
+      "statut": "ok",
+      "magasins": 51,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Fitness Park": {
+      "statut": "ok",
+      "magasins": 867,
+      "nouveaux": 0,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "Keep Cool": {
+      "statut": "ok",
+      "magasins": 246,
+      "nouveaux": 1,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 0
+     },
+     "L'Orange Bleue": {
+      "statut": "ok",
+      "magasins": 404,
+      "nouveaux": 2,
+      "pages_sans_magasin_ignorees": 0,
+      "disparus": 1
+     }
+    },
+    "nouveaux": [
+     {
+      "reseau": "Boulangerie Ange",
+      "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-narbonne-crabit/",
+      "adresse": "non lue sur la page, à vérifier"
+     },
+     {
+      "reseau": "Keep Cool",
+      "lien": "https://www.keepcool.fr/clubs/salle-de-sport-vescovato",
+      "cp": "20215",
+      "ville": "Vescovato"
+     },
+     {
+      "reseau": "L'Orange Bleue",
+      "lien": "https://www.lorangebleue.fr/clubs/koenigsmacker/",
+      "cp": "57970",
+      "ville": "KOENIGSMACKER"
+     },
+     {
+      "reseau": "L'Orange Bleue",
+      "lien": "https://www.lorangebleue.fr/clubs/lisses/",
+      "cp": "91090",
+      "ville": "LISSES"
+     }
+    ]
+   }
+  },
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [],
+    "nouveaux": [
+     {
+      "reseau": "L'Orange Bleue",
+      "titre": "« Un club à taille humaine, une ambiance conviviale » : l’Orange Bleue lance une nouvelle salle de sport à Saint-Brieuc - maville.com",
+      "source": "maville.com",
+      "publie": "Mon, 28 Dec 2026",
+      "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORnRDV3NvdnNUVUFIQjh5T3VLU1lOcW9oRkx0aGx0cEVGeUFnMllsbHoyNDUxYWZLYUdETlgwTGRWTlIzMGFSUmJGclQ1MUtkYnhDWDM1bG5DdU42YmxSQmYwR2ZobzIxZkY2NUo1WkJ1dnZHcTNsYmpTSmRwSFlyeFZGMVdEb2ljNGtLUlNRWGJPOFc1NGlwak0zYzROcWx2ZlhEa214SjRJQThjTTJsdTdLd2hzYnFWdmJZWk1YenB2eWNfUzBiVldPOGg5WDJsc0c1Y00yQWFRX0w2VHEyaTFkYWxvRldjY09KUWNTNUN2UzllU0k1VWlVMDRKQkxUTVc0T2pILTRrekVh?oc=5"
+     }
+    ],
     "requetes_ko": []
    }
   },
   "fournisseurs": {
    "statut": "ok",
    "resultat": {
-    "alertes": [],
-    "fournisseurs_suivis": 1475
+    "alertes": [
+     {
+      "source": "Registre",
+      "date": "2026-12-28",
+      "fournisseur": "HACHEMI DJAICH",
+      "siren": "851461657",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/851461657"
+     },
+     {
+      "source": "Registre",
+      "date": "2026-12-28",
+      "fournisseur": "YOUSSEF HASNAOUI (HSN SERVICES)",
+      "siren": "953823952",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/953823952"
+     },
+     {
+      "source": "Registre",
+      "date": "2026-12-28",
+      "fournisseur": "JILI LOGISTIQUE",
+      "siren": "878517531",
+      "quoi": "société cessée (radiée du registre)",
+      "lien": "https://annuaire-entreprises.data.gouv.fr/entreprise/878517531"
+     }
+    ],
+    "fournisseurs_suivis": 1472
    }
   },
   "prix": {
    "statut": "ok",
    "resultat": {
     "source": "energy-charts.info (prix spot day-ahead France, moyenne journalière base)",
-    "dernier_jour": "2026-12-27",
-    "moy_7j": 118.0,
-    "moy_30j": 192.0,
-    "moy_365j": 107.2,
-    "seuil_bas_20pct": 45.2,
-    "rang_7j_sur_an_pct": 65,
+    "dernier_jour": "2026-12-28",
+    "moy_7j": 100.0,
+    "moy_30j": 187.1,
+    "moy_365j": 107.1,
+    "seuil_bas_20pct": 45.1,
+    "rang_7j_sur_an_pct": 53,
     "alerte_deja_envoyee_le": "2026-12-23",
     "alerte": null
    }

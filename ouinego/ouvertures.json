@@ -185,6 +185,33 @@
    "cp": "33470",
    "ville": "GUJAN-MESTRAS",
    "date": "2026-12-21"
+  },
+  {
+   "reseau": "Boulangerie Ange",
+   "lien": "https://www.boulangerie-ange.fr/stores/boulangerie-ange-narbonne-crabit/",
+   "adresse": "non lue sur la page, à vérifier",
+   "date": "2026-12-28"
+  },
+  {
+   "reseau": "Keep Cool",
+   "lien": "https://www.keepcool.fr/clubs/salle-de-sport-vescovato",
+   "cp": "20215",
+   "ville": "Vescovato",
+   "date": "2026-12-28"
+  },
+  {
+   "reseau": "L'Orange Bleue",
+   "lien": "https://www.lorangebleue.fr/clubs/koenigsmacker/",
+   "cp": "57970",
+   "ville": "KOENIGSMACKER",
+   "date": "2026-12-28"
+  },
+  {
+   "reseau": "L'Orange Bleue",
+   "lien": "https://www.lorangebleue.fr/clubs/lisses/",
+   "cp": "91090",
+   "ville": "LISSES",
+   "date": "2026-12-28"
   }
  ]
 }
