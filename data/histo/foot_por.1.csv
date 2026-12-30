@@ -1055,3 +1055,5 @@ id,t,dom,ext,sd,se,ville,pays,alt,pluie_mm,vent_kmh,temp_c
 401885354,2026-12-28T18:00Z,Maritimo,Braga,0,2,Funchal,Portugal,280.0,0,8.0,15.2
 401885355,2026-12-28T18:45Z,Gil Vicente,Arouca,1,1,Barcelos,Portugal,36.0,0,6.4,11.8
 401885352,2026-12-28T20:45Z,FC Porto,C.D. Nacional,3,1,Porto,Portugal,91.0,0,12.3,12.8
+401885357,2026-12-29T18:45Z,Casa Pia,FC Famalicao,2,2,Rio Maior,Portugal,82.0,0,1.9,13.1
+401885350,2026-12-29T20:45Z,Benfica,Sporting CP,3,1,Lisbon,Portugal,68.0,0,2.3,11.4
