@@ -1,18 +1,10 @@
 {
- "maj": "2027-01-01T13:11+00:00",
+ "maj": "2027-01-02T11:45+00:00",
  "robots": {
   "presse": {
    "statut": "ok",
    "resultat": {
-    "nouveaux": [
-     {
-      "reseau": "Fitness Park",
-      "titre": "Lyon. La troisième en centre-ville : Fitness Park annonce l’ouverture d’une salle de sport à La Part-Dieu - Le Progrès",
-      "source": "Le Progrès",
-      "publie": "Thu, 31 Dec 2026",
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYzFTazhOWHdwZ1hWeW5kR1ozLXVhTjZ4M21KWk9jdmNTeXZkRG05S3IzQjI1SkdnSVVSaVc3dVgxU1FjUnNiM2VPV21UV29ydmJfVkU1MWUtZnVid1dBbk1ZN2d4bnVaZDM5SXE4aWlRM01WaExGNFVueXh1ZHo1QktlaFhYUkhocHNRUWVEdmFvWDhpZ1JCRzVRajFSMHhZSnNNazV4WDVlb3VSSzZBUEROdWFoa3JOQUhPTk1yZ2F3THg5UFlXR3VZQWtFenZkbE5NcXFoazJWQQ?oc=5"
-     }
-    ],
+    "nouveaux": [],
     "requetes_ko": []
    }
   },
@@ -20,11 +12,7 @@
    "statut": "ok",
    "resultat": {
     "alertes": [],
-    "fournisseurs_suivis": 1472,
-    "erreurs": [
-     "presse: HTTP Error 429: Too Many Requests",
-     "presse: HTTP Error 429: Too Many Requests"
-    ]
+    "fournisseurs_suivis": 1472
    }
   },
   "prix": {
